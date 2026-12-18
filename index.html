@@ -1,40 +1,41 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><title>PSX Setups</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PSX Setups</title>
 <style>
-body{font-family:sans-serif;padding:16px}
-table{border-collapse:collapse;width:100%;margin-bottom:24px}
-th,td{border:1px solid #ccc;padding:6px;font-size:13px;text-align:right}
-th{background:#eee}
-h2{margin-top:24px}
+body{font-family:sans-serif;padding:16px;margin:auto;max-width:1500px;color:#222} table{border-collapse:collapse;width:100%;margin-bottom:24px} th,td{border:1px solid #ccc;padding:6px;font-size:13px;text-align:right} th{background:#eee} h2{margin-top:24px} .scroll{overflow-x:auto} #summary{padding:12px;background:#f1f4f7;border-radius:6px} .error{color:#a22}
 </style></head><body>
 <h1>PSX Setups (weekly/monthly)</h1>
-<div id="app">Loading…</div>
+<p id="summary">Loading scan summary…</p><main id="app"></main>
 <script>
-const names={
-L1:"L1 — DZ Direct Entry (RR≥2)",
-L2:"L2 — DZ RR<2 / Manual",
-L3:"L3 — Engulfing Deeper Entry",
-L4:"L4 — DZ Touch / Confirmation",
-L5:"L5 — Trendline Breakout",
-L6:"L6 — Rectangle Breakout",
-L7:"L7 — False Breakout"
-};
-(async()=>{
-let html="";
-for(const k of Object.keys(names)){
- try{
-  const r=await fetch(`output/${k}.json`);
-  const d=await r.json();
-  html+=`<h2>${names[k]} (${d.count||0})</h2>`;
-  if(!d.rows||!d.rows.length){html+="<p>No setups.</p>";continue;}
-  html+="<table><tr><th>Symbol</th><th>TF</th><th>Entry</th><th>Stop</th><th>Target</th><th>RR</th><th>Note</th></tr>";
-  for(const x of d.rows){
-   html+=`<tr><td>${x.symbol||""}</td><td>${x.tf||""}</td><td>${x.entry??""}</td>
-   <td>${x.stop??""}</td><td>${x.target??""}</td><td>${x.rr??""}</td><td>${x.note||""}</td></tr>`;
-  }
-  html+="</table>";
- }catch(e){html+=`<h2>${names[k]}</h2><p>Not available yet.</p>`;}
+const names={L1:"L1 — DZ Direct Entry (RR≥2)",L2:"L2 — DZ RR<2 / Manual",L3:"L3 — Engulfing Deeper Entry",L4:"L4 — DZ Touch / Confirmation",L5:"L5 — Trendline Breakout",L6:"L6 — Rectangle Breakout",L7:"L7 — False Breakout"};
+async function loadJson(path){
+  const response=await fetch(path,{cache:"no-store",signal:AbortSignal.timeout(25000)});
+  if(!response.ok) throw new Error("HTTP "+response.status);
+  return response.json();
 }
-document.getElementById("app").innerHTML=html;
-})();
+function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=String(text);return e;}
+const app=document.getElementById("app"), summary=document.getElementById("summary");
+loadJson("output/scan_meta.json").then(m=>{
+  const when=m.generated_at?new Date(m.generated_at).toLocaleString():"Unknown";
+  summary.textContent="Last scan: "+when+" | Stocks processed: "+(m.processed??"Unknown")+" / "+m.symbols+" | Failed: "+(m.failed??(m.errors||[]).length);
+}).catch(()=>{summary.textContent="Scan summary unavailable.";});
+const sections={};
+for(const [key,name] of Object.entries(names)){
+  const section=element("section"), heading=element("h2",name), content=element("div","Loading…");
+  section.append(heading,content);app.append(section);sections[key]={heading,content};
+}
+for(const key of Object.keys(names)){
+  const {heading,content}=sections[key];
+  loadJson("output/"+key+".json").then(data=>{
+    const rows=Array.isArray(data.rows)?data.rows:[];
+    heading.textContent=names[key]+" ("+rows.length+")";content.replaceChildren();
+    if(!rows.length){content.textContent="No setups.";return;}
+    content.className="scroll";
+    const table=element("table"), header=element("tr");
+    for(const label of ["Symbol","TF","Entry","Stop","Target","RR","Note"])header.append(element("th",label));
+    const thead=element("thead");thead.append(header);table.append(thead);
+    const body=element("tbody");
+    for(const row of rows){const tr=element("tr");for(const field of ["symbol","tf","entry","stop","target","rr","note"])tr.append(element("td",row[field]??""));body.append(tr);}
+    table.append(body);content.append(table);
+  }).catch(()=>{content.className="error";content.textContent="Results could not be loaded. Please refresh the page.";});
+}
 </script></body></html>
