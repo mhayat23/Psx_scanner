@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-18T07:05:22.164689Z",
+  "symbols": 13,
+  "counts": {
+    "L1": 0,
+    "L2": 0,
+    "L3": 0,
+    "L4": 0,
+    "L5": 0,
+    "L6": 0,
+    "L7": 0
+  },
+  "errors": [
+    {
+      "symbol": "OGDC",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/OGDC"
+    },
+    {
+      "symbol": "PPL",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/PPL"
+    },
+    {
+      "symbol": "BIPL",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/BIPL"
+    },
+    {
+      "symbol": "FFC",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/FFC"
+    },
+    {
+      "symbol": "EFERT",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/EFERT"
+    },
+    {
+      "symbol": "HUBC",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/HUBC"
+    },
+    {
+      "symbol": "MTL",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/MTL"
+    },
+    {
+      "symbol": "MARI",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/MARI"
+    },
+    {
+      "symbol": "AIRLINK",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/AIRLINK"
+    },
+    {
+      "symbol": "SYS",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/SYS"
+    },
+    {
+      "symbol": "HINOON",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/HINOON"
+    },
+    {
+      "symbol": "FATIMA",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/FATIMA"
+    },
+    {
+      "symbol": "GHNI",
+      "error": "404 Client Error: Not Found for url: https://dps.psx.com.pk/timeseries/eod/GHNI"
+    }
+  ]
+}
