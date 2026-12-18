@@ -1,6 +1,57 @@
 {
-  "generated_at": "2026-12-18T08:25:48.435021Z",
+  "generated_at": "2026-12-18T10:04:13.448764Z",
   "list": "L5",
-  "count": 0,
-  "rows": []
+  "count": 5,
+  "rows": [
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "entry": 31.2011,
+      "stop": null,
+      "target": null,
+      "rr": null,
+      "note": "trendline auto-candidate breakout; verify visually",
+      "list": "L5"
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "entry": 401.4911,
+      "stop": null,
+      "target": null,
+      "rr": null,
+      "note": "trendline auto-candidate breakout; verify visually",
+      "list": "L5"
+    },
+    {
+      "symbol": "KSBP",
+      "tf": "W",
+      "entry": 218.2244,
+      "stop": null,
+      "target": null,
+      "rr": null,
+      "note": "trendline auto-candidate breakout; verify visually",
+      "list": "L5"
+    },
+    {
+      "symbol": "PPP",
+      "tf": "M",
+      "entry": 136.7987,
+      "stop": null,
+      "target": null,
+      "rr": null,
+      "note": "trendline auto-candidate breakout; verify visually",
+      "list": "L5"
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "W",
+      "entry": 92.5685,
+      "stop": null,
+      "target": null,
+      "rr": null,
+      "note": "trendline auto-candidate breakout; verify visually",
+      "list": "L5"
+    }
+  ]
 }

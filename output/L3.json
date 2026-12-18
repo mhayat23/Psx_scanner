@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-18T08:25:48.435021Z",
+  "generated_at": "2026-12-18T10:04:13.448764Z",
   "list": "L3",
-  "count": 0,
-  "rows": []
+  "count": 1,
+  "rows": [
+    {
+      "symbol": "ZIL",
+      "tf": "M",
+      "entry": 334.88,
+      "stop": 275.15,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 334.88,
+      "dz_distal": 275.15,
+      "note": "bullish engulfing in/near DZ: manual deeper entry",
+      "list": "L3"
+    }
+  ]
 }
