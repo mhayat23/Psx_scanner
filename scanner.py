@@ -323,56 +323,82 @@ STRATEGIES = {"L1": strat_L1, "L2": strat_L2, "L3": strat_L3, "L4": strat_L4,
               "L5": strat_L5, "L6": strat_L6, "L7": strat_L7}
 
 # ---------------- MAIN ----------------
+def legacy_setups(symbol, tf, bars, daily, day):
+    """Evaluate the current scanner rules on the same prices as the book rules."""
+    result = {k: [] for k in STRATEGIES}
+    dz, sz = detect_zones(bars, tf, "DZ"), detect_zones(bars, tf, "SZ")
+    for k in ("L1", "L2", "L3", "L4"):
+        result[k] = STRATEGIES[k](symbol, tf, bars, dz, sz)
+    monthly = monthly_supply_before(daily, day)
+    result.update(confirmed_breakouts(symbol, tf, bars, dz, sz, monthly, day))
+    return result
+
+
 def main():
-    symbols = [s.strip().upper() for s in SYMBOLS_FILE.read_text().splitlines()
-               if s.strip() and not s.startswith("#")]
+    from book_rules import book_setups
+    symbols = list(dict.fromkeys(s.strip().upper() for s in SYMBOLS_FILE.read_text().splitlines()
+                                 if s.strip() and not s.startswith("#")))
     OUT_DIR.mkdir(exist_ok=True)
     lists = {k: [] for k in STRATEGIES}
-    errors, skipped = [], []
+    legacy_counts = {k: 0 for k in STRATEGIES}
+    changes, errors, skipped = [], [], []
     processed = 0
     scan_time = pd.Timestamp.now(tz="Asia/Karachi")
-    for s in symbols:
-        try:
-            eod = fetch_eod(s)
-            any_timeframe = False
-            for tf in TIMEFRAMES:
-                bars, signal_day = closed_resample(eod, tf, scan_time)
-                if len(bars) < 30:
-                    skipped.append({"symbol": s, "tf": tf, "expected_close": str(signal_day.date())})
-                    continue
-                any_timeframe = True
-                dz = detect_zones(bars, tf, "DZ")
-                sz = detect_zones(bars, tf, "SZ")
-                for k in ("L1", "L2", "L3", "L4"):
-                    for row in STRATEGIES[k](s, tf, bars, dz, sz):
-                        row.update({"list": k, "candle_closed": str(signal_day.date())})
-                        lists[k].append(row)
-                monthly_supply = monthly_supply_before(eod, signal_day)
-                for k, rows in confirmed_breakouts(s, tf, bars, dz, sz, monthly_supply, signal_day).items():
-                    for row in rows:
-                        row["list"] = k
-                        lists[k].append(row)
-            if not any_timeframe:
-                raise ValueError("Latest completed candle unavailable or insufficient history")
-            processed += 1
-        except Exception as e:
-            errors.append({"symbol": s, "error": str(e)})
-        finally:
-            time.sleep(REQUEST_SLEEP)
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = {pool.submit(fetch_eod, s): s for s in symbols}
+        for future in as_completed(futures):
+            s = futures[future]
+            try:
+                eod = future.result()
+                stock_rows = {k: [] for k in STRATEGIES}
+                stock_legacy = {k: 0 for k in STRATEGIES}
+                stock_changes = []
+                any_timeframe = False
+                for tf in TIMEFRAMES:
+                    bars, day = closed_resample(eod, tf, scan_time)
+                    if len(bars) < 30:
+                        skipped.append({"symbol": s, "tf": tf, "expected_close": str(day.date())})
+                        continue
+                    any_timeframe = True
+                    old = legacy_setups(s, tf, bars, eod, day)
+                    new = book_setups(s, tf, bars, eod, day)
+                    for k in STRATEGIES:
+                        stock_legacy[k] += len(old[k])
+                        if bool(old[k]) != bool(new[k]):
+                            stock_changes.append({"symbol": s, "tf": tf, "list": k,
+                                                  "legacy": bool(old[k]), "book": bool(new[k])})
+                        for row in new[k]:
+                            stock_rows[k].append(dict(row, list=k, candle_closed=str(day.date())))
+                if not any_timeframe:
+                    raise ValueError("Latest completed candle unavailable or insufficient history")
+                for k in STRATEGIES:
+                    lists[k].extend(stock_rows[k])
+                    legacy_counts[k] += stock_legacy[k]
+                changes.extend(stock_changes)
+                processed += 1
+            except Exception as e:
+                errors.append({"symbol": s, "error": str(e)})
+            if (processed + len(errors)) % 20 == 0:
+                print(f"Processed {processed + len(errors)}/{len(symbols)}", flush=True)
     if not processed:
         print("No stocks processed successfully:", json.dumps(errors))
         raise RuntimeError("All stock histories failed; existing output retained")
     now = datetime.datetime.now(datetime.timezone.utc).isoformat()
-    counts = {}
+    counts = {k: len(rows) for k, rows in lists.items()}
     for k, rows in lists.items():
-        counts[k] = len(rows)
         (OUT_DIR / f"{k}.json").write_text(json.dumps(
-            {"generated_at": now, "list": k, "count": len(rows), "rows": rows}, indent=2))
+            {"generated_at": now, "list": k, "count": len(rows), "rows": rows}, indent=2, allow_nan=False))
+    (OUT_DIR / "comparison.json").write_text(json.dumps(
+        {"generated_at": now, "legacy_counts": legacy_counts, "book_counts": counts,
+         "changes": changes, "note": "Same data and closed periods. Counts compare candidates, not returns."},
+        indent=2, allow_nan=False))
     (OUT_DIR / "scan_meta.json").write_text(json.dumps(
         {"generated_at": now, "symbols": len(symbols), "processed": processed,
          "failed": len(errors), "counts": counts, "errors": errors, "skipped": skipped,
-         "closed_candles_only": True, "monthly_supply_filter": True}, indent=2))
-    print("Done", counts, "errors", len(errors))
+         "closed_candles_only": True, "monthly_supply_filter": True,
+         "strategy": "book-strategy"}, indent=2, allow_nan=False))
+    print("Done", counts, "processed", processed, "errors", len(errors))
 
 
 if __name__ == "__main__":

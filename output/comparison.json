@@ -1,0 +1,5351 @@
+{
+  "generated_at": "2026-12-18T12:53:58.945321+00:00",
+  "legacy_counts": {
+    "L1": 153,
+    "L2": 292,
+    "L3": 14,
+    "L4": 289,
+    "L5": 6,
+    "L6": 14,
+    "L7": 0
+  },
+  "book_counts": {
+    "L1": 6,
+    "L2": 3,
+    "L3": 0,
+    "L4": 4,
+    "L5": 0,
+    "L6": 0,
+    "L7": 0
+  },
+  "changes": [
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FPRM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": false,
+      "book": true
+    },
+    {
+      "symbol": "FPRM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FPRM",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SPEL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TREET",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TREET",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JVDC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JVDC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CNERGY",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CNERGY",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCCL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLRF1",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLRF1",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLRF1",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLRF1",
+      "tf": "M",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSGC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MLCF",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MLCF",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ORM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ORM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PRL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PRL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PRL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OGDC",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OGDC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OGDC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OGDC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BLUEX",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MACFL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MACFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MACFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BPL",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAEL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAEL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BCL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BCL",
+      "tf": "M",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CLOV",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPHL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPHL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "THCCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "THCCL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "THCCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FPJM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FPJM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QUICE",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QUICE",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AIRLINK",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AIRLINK",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AIRLINK",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CWHC",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CWHC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVES",
+      "tf": "W",
+      "list": "L1",
+      "legacy": false,
+      "book": true
+    },
+    {
+      "symbol": "WAVES",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVES",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DGKC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DGKC",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DGKC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEARL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEARL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEARL",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEARL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DCR",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DCR",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DCR",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPQL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPQL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPQL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPQL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPQL",
+      "tf": "M",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCEPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCEPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NOVENTRA",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NOVENTRA",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NOVENTRA",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EMCO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EMCO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EMCO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EFERT",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EFERT",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EFERT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EFERT",
+      "tf": "M",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FANM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FANM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FANM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FANM",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SAZEW",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SAZEW",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SAZEW",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "INIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "INIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "INIL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYS",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NML",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MWMP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MWMP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MWMP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ENGROH",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ENGROH",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRSL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRSL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NRSL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHDAT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SGF",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SGF",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LIVEN",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LIVEN",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ILP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ILP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PREMA",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PREMA",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PREMA",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOMCL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOMCL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOMCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LUCK",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LUCK",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNGP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNGP",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNGP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDLI",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDLI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHDT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHDT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHDT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GDL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FATIMA",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FATIMA",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FATIMA",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FATIMA",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSML",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFMOD",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFMOD",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFMOD",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFMOD",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TRSM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TRSM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TRSM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TRSM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MERIT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MERIT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MERIT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ADAMS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ADAMS",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ADAMS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ADAMS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IPAK",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IPAK",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTSM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTSM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTSM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AVN",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AVN",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AVN",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASHT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASHT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MUGHAL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MUGHAL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MUGHAL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MUGHAL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CEPB",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CEPB",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ICL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ICL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ICL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ACPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ACPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KTML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KTML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KTML",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KTML",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KTML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HCAR",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HCAR",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HCAR",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTMM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTMM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FTMM",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNWM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNWM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNWM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KSBP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KSBP",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KSBP",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KSBP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TCORP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TCORP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TCORP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TCORP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HRPL",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HRPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ICCI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ICCI",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DYNO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DYNO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DYNO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LEUL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LEUL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LEUL",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHE",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHE",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IREIT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FLYNG",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FLYNG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHNI",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHNI",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LOADS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LOADS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OML",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IMAGE",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IMAGE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IMAGE",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFAGRO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JSML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JSML",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TATM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TATM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TATM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IDEAL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IDEAL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IDEAL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OCTOPUS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATRL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATRL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATRL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CSAP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CSAP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CSAP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKQATAR",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LCI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GWLC",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GWLC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GWLC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GWLC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UBDL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UBDL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UBDL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UBDL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SRR",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PQGTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PQGTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GAL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GAL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GTYR",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GTYR",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GTYR",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASTM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GLAXO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GLAXO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GLAXO",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GLAXO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NETSOL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": false,
+      "book": true
+    },
+    {
+      "symbol": "NETSOL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NETSOL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BFBIO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ARCTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ARCTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIOC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIOC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JATM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JATM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JATM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSCL",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECTC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECTC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECTC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BUXL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BUXL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BUXL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SINDM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SINDM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SINDM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LPGL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LPGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "COLG",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "COLG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "COLG",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIFO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIFO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIFO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIFO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GADT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GADT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GADT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GOC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GOC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GOC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DAAG",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DAAG",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DAAG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOWL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOWL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOWL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOWL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JDMT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JDMT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JDMT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JDMT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PPP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ELCM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ELCM",
+      "tf": "W",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ELCM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KPUS",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KPUS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KPUS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DADX",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DADX",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MFFL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MFFL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MFFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MFFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SRVI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SRVI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UDPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CRTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CRTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CRTM",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CRTM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZIL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PKGS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PKGS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PKGS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FHAM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FHAM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FHAM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FHAM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKD",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKD",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKD",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKD",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EXIDE",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EXIDE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EXIDE",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EXIDE",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SURC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SURC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SURC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REDCO",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REDCO",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REDCO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GVGL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GVGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GVGL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GVGL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ECOP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ECOP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ECOP",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ECOP",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BWHL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BWHL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BWHL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BWHL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKOXY",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKOXY",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAKOXY",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FZCM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FZCM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SANSM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SANSM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SANSM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHFA",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHFA",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHFA",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHFA",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ANTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSYL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSYL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PSYL",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SITC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SITC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SITC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HAEL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HAEL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HAEL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEROZ",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEROZ",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEROZ",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEROZ",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OTSU",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OTSU",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OTSU",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BAFS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BAFS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BAFS",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNAI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNAI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SNAI",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIMM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIMM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBFL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBFL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ALNRS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ALNRS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ALNRS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ALNRS",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ALNRS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KCL",
+      "tf": "M",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DMC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KHYT",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KHYT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SASML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SASML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BHAT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BHAT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BHAT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CCM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CCM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CCM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CCM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CCM",
+      "tf": "M",
+      "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AABS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AABS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AABS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NSRM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NSRM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STJT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SIEM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SIEM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSOT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSOT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MSOT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REWM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REWM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REWM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "REWM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TICL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TICL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    }
+  ],
+  "note": "Same data and closed periods. Counts compare candidates, not returns."
+}
