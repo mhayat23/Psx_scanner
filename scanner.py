@@ -17,18 +17,33 @@ OUT_DIR              = Path("output")
 
 # ---------------- DATA ----------------
 def fetch_eod(symbol):
-    url = f"https://dps.psx.com.pk/timeseries/eod/{symbol}"
-    r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-    r.raise_for_status()
-    js = r.json()
-    data = js.get("data") if isinstance(js, dict) else js
-    rows = []
-    for it in data:
-        ts, close, vol, op, hi, lo = it[0], it[1], it[2], it[3], it[4], it[5]
-        if hi < lo: hi, lo = lo, hi
-        rows.append((pd.to_datetime(ts, unit="s"), op, hi, lo, close, vol))
-    df = pd.DataFrame(rows, columns=["date","open","high","low","close","volume"])
-    return df.set_index("date").sort_index()
+    import psxdata
+    raw = psxdata.stocks(symbol)
+    if raw is None or raw.empty:
+        raise ValueError("No historical prices returned")
+    df = raw.copy()
+    df.columns = [str(c).strip().lower() for c in df.columns]
+    if "date" not in df.columns:
+        if isinstance(df.index, pd.DatetimeIndex) or df.index.name == "date":
+            df = df.reset_index()
+            df.columns = [str(c).strip().lower() for c in df.columns]
+    required = ["date", "open", "high", "low", "close", "volume"]
+    missing = [c for c in required if c not in df.columns]
+    if missing:
+        raise ValueError(f"Missing historical fields: {missing}")
+    df = df[required].copy()
+    df["date"] = pd.to_datetime(df["date"], errors="coerce")
+    for c in required[1:]:
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    df = df.replace([np.inf, -np.inf], np.nan).dropna()
+    valid = ((df[["open", "high", "low", "close"]] > 0).all(axis=1)
+             & (df["volume"] >= 0)
+             & (df["high"] >= df[["open", "close", "low"]].max(axis=1))
+             & (df["low"] <= df[["open", "close", "high"]].min(axis=1)))
+    df = df.loc[valid].drop_duplicates("date", keep="last").set_index("date").sort_index()
+    if df.empty:
+        raise ValueError("No valid OHLCV bars returned")
+    return df
 
 def resample(df, tf):
     rule = "W-FRI" if tf == "W" else "ME"
@@ -225,6 +240,7 @@ def main():
     OUT_DIR.mkdir(exist_ok=True)
     lists = {k: [] for k in STRATEGIES}
     errors = []
+    processed = 0
     for s in symbols:
         try:
             eod = fetch_eod(s)
@@ -237,9 +253,14 @@ def main():
                     for row in fn(s, tf, df, dz, sz):
                         row["list"] = k
                         lists[k].append(row)
-            time.sleep(REQUEST_SLEEP)
+            processed += 1
         except Exception as e:
             errors.append({"symbol": s, "error": str(e)})
+        finally:
+            time.sleep(REQUEST_SLEEP)
+    if not processed:
+        print("No stocks processed successfully:", json.dumps(errors))
+        raise RuntimeError("All stock histories failed; existing output retained")
     now = datetime.datetime.utcnow().isoformat() + "Z"
     counts = {}
     for k, rows in lists.items():
@@ -247,7 +268,7 @@ def main():
         (OUT_DIR / f"{k}.json").write_text(json.dumps(
             {"generated_at": now, "list": k, "count": len(rows), "rows": rows}, indent=2))
     (OUT_DIR / "scan_meta.json").write_text(json.dumps(
-        {"generated_at": now, "symbols": len(symbols), "counts": counts, "errors": errors}, indent=2))
+        {"generated_at": now, "symbols": len(symbols), "processed": processed, "failed": len(errors), "counts": counts, "errors": errors}, indent=2))
     print("Done", counts, "errors", len(errors))
 
 if __name__ == "__main__":
