@@ -43,6 +43,10 @@ def fetch_eod(symbol):
     df = df.loc[valid].drop_duplicates("date", keep="last").set_index("date").sort_index()
     if df.empty:
         raise ValueError("No valid OHLCV bars returned")
+    idx = pd.DatetimeIndex(df.index)
+    if idx.tz is not None:
+        idx = idx.tz_convert("Asia/Karachi").tz_localize(None)
+    df.index = idx.normalize()
     return df
 
 def resample(df, tf):
@@ -111,6 +115,91 @@ def nearest_sz_above(zones, price):
 def near_dz(zones, price, tol=0.05):
     cand = [z for z in zones if z["dist"] <= price <= z["prox"]*(1+tol)]
     return sorted(cand, key=lambda z: abs(price - z["prox"]))[0] if cand else None
+
+
+# Calendar dates from the PSX 2026 holiday notice. Update annually from PSX notices.
+# Unknown holidays use weekdays conservatively; a missing final session is never backfilled.
+PSX_HOLIDAYS = set(pd.to_datetime([
+    "2026-02-05", "2026-03-20", "2026-03-23", "2026-05-01",
+    "2026-05-26", "2026-05-27", "2026-05-28", "2026-06-25", "2026-06-26",
+    "2026-08-14", "2026-08-25", "2026-11-09", "2026-12-25",
+]).normalize())
+
+
+def latest_closed_period(tf, now):
+    local = pd.Timestamp(now).tz_convert("Asia/Karachi")
+    freq = "W-FRI" if tf == "W" else "M"
+    period = local.tz_localize(None).to_period(freq)
+    while True:
+        sessions = [d for d in pd.bdate_range(period.start_time.normalize(), period.end_time.normalize())
+                    if d not in PSX_HOLIDAYS]
+        if not sessions:
+            period -= 1
+            continue
+        final_day = sessions[-1]
+        # Friday regular trading ends at 16:30 PKT. Allow time for EOD publication.
+        cutoff = (final_day + pd.Timedelta(hours=17)).tz_localize("Asia/Karachi")
+        if local >= cutoff:
+            return period, final_day
+        period -= 1
+
+
+def closed_resample(eod, tf, now):
+    period, final_day = latest_closed_period(tf, now)
+    freq = "W-FRI" if tf == "W" else "M"
+    dates = pd.DatetimeIndex(eod.index).normalize()
+    if not (dates == final_day).any():
+        return pd.DataFrame(), final_day
+    bars = resample(eod, tf)
+    bars = bars.loc[bars.index.to_period(freq) <= period]
+    if bars.empty or bars.index[-1].to_period(freq) != period:
+        return pd.DataFrame(), final_day
+    return bars, final_day
+
+
+def monthly_supply_before(eod, signal_day):
+    prior = eod.loc[eod.index.to_period("M") < signal_day.to_period("M")]
+    monthly = resample(prior, "M")
+    if len(monthly) < 30:
+        return None
+    zones = detect_zones(monthly, "M", "SZ")
+    # A supply base needs a subsequent departure below its proximal edge.
+    return [z for z in zones if z["formed_idx"] + 1 < len(monthly)
+            and (monthly["close"].iloc[z["formed_idx"]+1:] < z["prox"]).any()]
+
+
+def confirmed_breakouts(symbol, tf, bars, dz, sz, monthly_supply, signal_day):
+    result = {"L5": [], "L6": [], "L7": []}
+    if monthly_supply is None or len(bars) < BREAKOUT_LOOKBACK + 2:
+        return result
+    candle = bars.iloc[-1]
+    close = float(candle["close"])
+    # Check zones as they existed before the signal month, including both boundaries.
+    if any(min(z["prox"], z["dist"]) <= close <= max(z["prox"], z["dist"])
+           for z in monthly_supply):
+        return result
+    stop = float(candle["low"])
+    if stop >= close:
+        return result
+    overhead = [z for z in monthly_supply if z["prox"] > close]
+    next_zone = min(overhead, key=lambda z: z["prox"]) if overhead else None
+    target = float(next_zone["prox"]) if next_zone else None
+    rr = round((target-close)/(close-stop), 2) if target is not None else None
+    for key, fn in (("L5", strat_L5), ("L6", strat_L6)):
+        # These strategies test the last closed bar against the preceding bars only.
+        for row in fn(symbol, tf, bars, dz, sz):
+            level = float(row["entry"])
+            if close <= level:
+                continue
+            row.update({"entry": round(close, 4), "breakout_level": round(level, 4),
+                        "stop": round(stop, 4), "target": target, "rr": rr,
+                        "candle_closed": str(signal_day.date()),
+                        "monthly_supply_checked": True,
+                        "note": "Latest closed candle; entry is signal close, stop is signal low"})
+            result[key].append(row)
+    # L7 is a failed-breakout warning and is excluded from trade candidates.
+    return result
+
 
 # ---------------- STRATEGIES ----------------
 
@@ -239,20 +328,32 @@ def main():
                if s.strip() and not s.startswith("#")]
     OUT_DIR.mkdir(exist_ok=True)
     lists = {k: [] for k in STRATEGIES}
-    errors = []
+    errors, skipped = [], []
     processed = 0
+    scan_time = pd.Timestamp.now(tz="Asia/Karachi")
     for s in symbols:
         try:
             eod = fetch_eod(s)
+            any_timeframe = False
             for tf in TIMEFRAMES:
-                df = resample(eod, tf)
-                if len(df) < 30: continue
-                dz = detect_zones(df, tf, "DZ")
-                sz = detect_zones(df, tf, "SZ")
-                for k, fn in STRATEGIES.items():
-                    for row in fn(s, tf, df, dz, sz):
+                bars, signal_day = closed_resample(eod, tf, scan_time)
+                if len(bars) < 30:
+                    skipped.append({"symbol": s, "tf": tf, "expected_close": str(signal_day.date())})
+                    continue
+                any_timeframe = True
+                dz = detect_zones(bars, tf, "DZ")
+                sz = detect_zones(bars, tf, "SZ")
+                for k in ("L1", "L2", "L3", "L4"):
+                    for row in STRATEGIES[k](s, tf, bars, dz, sz):
+                        row.update({"list": k, "candle_closed": str(signal_day.date())})
+                        lists[k].append(row)
+                monthly_supply = monthly_supply_before(eod, signal_day)
+                for k, rows in confirmed_breakouts(s, tf, bars, dz, sz, monthly_supply, signal_day).items():
+                    for row in rows:
                         row["list"] = k
                         lists[k].append(row)
+            if not any_timeframe:
+                raise ValueError("Latest completed candle unavailable or insufficient history")
             processed += 1
         except Exception as e:
             errors.append({"symbol": s, "error": str(e)})
@@ -261,15 +362,18 @@ def main():
     if not processed:
         print("No stocks processed successfully:", json.dumps(errors))
         raise RuntimeError("All stock histories failed; existing output retained")
-    now = datetime.datetime.utcnow().isoformat() + "Z"
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat()
     counts = {}
     for k, rows in lists.items():
         counts[k] = len(rows)
         (OUT_DIR / f"{k}.json").write_text(json.dumps(
             {"generated_at": now, "list": k, "count": len(rows), "rows": rows}, indent=2))
     (OUT_DIR / "scan_meta.json").write_text(json.dumps(
-        {"generated_at": now, "symbols": len(symbols), "processed": processed, "failed": len(errors), "counts": counts, "errors": errors}, indent=2))
+        {"generated_at": now, "symbols": len(symbols), "processed": processed,
+         "failed": len(errors), "counts": counts, "errors": errors, "skipped": skipped,
+         "closed_candles_only": True, "monthly_supply_filter": True}, indent=2))
     print("Done", counts, "errors", len(errors))
+
 
 if __name__ == "__main__":
     main()
