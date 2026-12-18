@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:46:00.212034+00:00",
+  "generated_at": "2026-12-18T12:53:58.945321+00:00",
   "legacy_counts": {
     "L1": 153,
     "L2": 292,
@@ -19,6 +19,62 @@
     "L7": 0
   },
   "changes": [
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TPLP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIBTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
     {
       "symbol": "FPRM",
       "tf": "W",
@@ -41,34 +97,6 @@
       "book": false
     },
     {
-      "symbol": "ITANZ",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ITANZ",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TPLP",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TPLP",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "SPEL",
       "tf": "M",
       "list": "L2",
@@ -76,48 +104,6 @@
       "book": false
     },
     {
-      "symbol": "CNERGY",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CNERGY",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PIBTL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PIBTL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PIBTL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PIBTL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "TREET",
       "tf": "W",
       "list": "L2",
@@ -146,91 +132,35 @@
       "book": false
     },
     {
-      "symbol": "FCCL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FCCL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FCCL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NCPL",
+      "symbol": "CNERGY",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "NCPL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NCPL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAVESAPP",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAVESAPP",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAVESAPP",
+      "symbol": "CNERGY",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "WAVESAPP",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SMCPL",
+      "symbol": "FCCL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SMCPL",
+      "symbol": "FCCL",
       "tf": "W",
-      "list": "L6",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SMCPL",
+      "symbol": "FCCL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
@@ -261,6 +191,76 @@
       "symbol": "TPLRF1",
       "tf": "M",
       "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SMCPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAVESAPP",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -321,55 +321,6 @@
       "book": false
     },
     {
-      "symbol": "PRL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PRL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PRL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OGDC",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OGDC",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OGDC",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OGDC",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "ORM",
       "tf": "W",
       "list": "L1",
@@ -384,133 +335,49 @@
       "book": false
     },
     {
-      "symbol": "MACFL",
+      "symbol": "PRL",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MACFL",
+      "symbol": "PRL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PRL",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MACFL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BNL",
+      "symbol": "OGDC",
       "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BNL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FFL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FFL",
-      "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FFL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SSOM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SSOM",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SSOM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GCIL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GCIL",
+      "symbol": "OGDC",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GCIL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GCIL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EPCL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EPCL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EPCL",
+      "symbol": "OGDC",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "EPCL",
+      "symbol": "OGDC",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -524,14 +391,133 @@
       "book": false
     },
     {
-      "symbol": "PAEL",
+      "symbol": "BNL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BNL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MACFL",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "PAEL",
+      "symbol": "MACFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MACFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GCIL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EPCL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -562,6 +548,20 @@
       "symbol": "BPL",
       "tf": "M",
       "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAEL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PAEL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -604,6 +604,27 @@
       "symbol": "BCL",
       "tf": "M",
       "list": "L5",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SLGL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -664,6 +685,41 @@
       "book": false
     },
     {
+      "symbol": "SEL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SEL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPHL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPHL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "THCCL",
       "tf": "W",
       "list": "L2",
@@ -681,27 +737,6 @@
       "symbol": "THCCL",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SLGL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SLGL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SLGL",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -734,90 +769,6 @@
       "book": false
     },
     {
-      "symbol": "CPHL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CPHL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SEL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SEL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SEL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MARI",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MARI",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MARI",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TELE",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TELE",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TELE",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TELE",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "AIRLINK",
       "tf": "W",
       "list": "L1",
@@ -835,27 +786,6 @@
       "symbol": "AIRLINK",
       "tf": "M",
       "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WASL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WASL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WASL",
-      "tf": "M",
-      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -870,6 +800,76 @@
       "symbol": "CWHC",
       "tf": "M",
       "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MARI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TELE",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WASL",
+      "tf": "M",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -986,6 +986,20 @@
       "book": false
     },
     {
+      "symbol": "ZAL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "DCR",
       "tf": "W",
       "list": "L2",
@@ -1077,6 +1091,27 @@
       "book": false
     },
     {
+      "symbol": "EMCO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EMCO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "EMCO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "EFERT",
       "tf": "W",
       "list": "L1",
@@ -1105,62 +1140,6 @@
       "book": false
     },
     {
-      "symbol": "ZAL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ZAL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EMCO",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EMCO",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EMCO",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GATM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GATM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GATM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "FANM",
       "tf": "W",
       "list": "L1",
@@ -1185,6 +1164,41 @@
       "symbol": "FANM",
       "tf": "M",
       "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GATM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -1287,16 +1301,23 @@
       "book": false
     },
     {
-      "symbol": "STL",
+      "symbol": "MWMP",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MWMP",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "STL",
+      "symbol": "MWMP",
       "tf": "M",
-      "list": "L4",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -1311,76 +1332,6 @@
       "symbol": "ENGROH",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ASL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ASL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ASL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NRSL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NRSL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NRSL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RPL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RPL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RPL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RPL",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -1392,135 +1343,72 @@
       "book": false
     },
     {
-      "symbol": "MWMP",
+      "symbol": "ASL",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MWMP",
+      "symbol": "ASL",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MWMP",
+      "symbol": "ASL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "BIPL",
+      "symbol": "NRSL",
       "tf": "W",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "BIPL",
+      "symbol": "NRSL",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "BIPL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SGF",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SGF",
+      "symbol": "NRSL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GGGL",
+      "symbol": "RPL",
       "tf": "W",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GGGL",
+      "symbol": "RPL",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GGGL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GGGL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DOL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DOL",
+      "symbol": "RPL",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "DOL",
+      "symbol": "RPL",
       "tf": "M",
       "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "LIVEN",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "LIVEN",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ILP",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ILP",
-      "tf": "M",
-      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -1532,6 +1420,118 @@
       "book": false
     },
     {
+      "symbol": "SGF",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SGF",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LIVEN",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LIVEN",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GGGL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DOL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ILP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ILP",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "PREMA",
       "tf": "W",
       "list": "L1",
@@ -1553,21 +1553,49 @@
       "book": false
     },
     {
-      "symbol": "SNGP",
+      "symbol": "SYM",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SNGP",
+      "symbol": "SYM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SYM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOMCL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TOMCL",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SNGP",
+      "symbol": "TOMCL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -1588,140 +1616,21 @@
       "book": false
     },
     {
-      "symbol": "TOMCL",
+      "symbol": "SNGP",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "TOMCL",
+      "symbol": "SNGP",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "TOMCL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FABL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FABL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FABL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FABL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SYM",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SYM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SYM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SYM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FATIMA",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FATIMA",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FATIMA",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FATIMA",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHDT",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHDT",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHDT",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CPPL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CPPL",
+      "symbol": "SNGP",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -1742,35 +1651,49 @@
       "book": false
     },
     {
-      "symbol": "SSML",
+      "symbol": "SHDT",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SSML",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MERIT",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MERIT",
+      "symbol": "SHDT",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MERIT",
+      "symbol": "SHDT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FABL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -1784,30 +1707,58 @@
       "book": false
     },
     {
-      "symbol": "ADAMS",
+      "symbol": "FATIMA",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ADAMS",
+      "symbol": "FATIMA",
       "tf": "W",
-      "list": "L6",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ADAMS",
+      "symbol": "FATIMA",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ADAMS",
+      "symbol": "FATIMA",
       "tf": "M",
       "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CPPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SSML",
+      "tf": "M",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -1840,27 +1791,6 @@
       "book": false
     },
     {
-      "symbol": "MEBL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MEBL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MEBL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "TRSM",
       "tf": "W",
       "list": "L2",
@@ -1889,112 +1819,49 @@
       "book": false
     },
     {
-      "symbol": "MTL",
+      "symbol": "MERIT",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MTL",
+      "symbol": "MERIT",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MTL",
+      "symbol": "MERIT",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "QTECH",
+      "symbol": "ADAMS",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "QTECH",
+      "symbol": "ADAMS",
       "tf": "W",
-      "list": "L4",
+      "list": "L6",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "QTECH",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "QTECH",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AVN",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AVN",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AVN",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "POML",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "POML",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HTL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HTL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HTL",
+      "symbol": "ADAMS",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "HTL",
+      "symbol": "ADAMS",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -2015,23 +1882,100 @@
       "book": false
     },
     {
-      "symbol": "POWER",
+      "symbol": "MTL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "POWER",
+      "symbol": "MTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MEBL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "POWER",
+      "symbol": "QTECH",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "QTECH",
       "tf": "M",
       "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IPAK",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IPAK",
+      "tf": "M",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -2057,16 +2001,51 @@
       "book": false
     },
     {
-      "symbol": "IPAK",
+      "symbol": "AVN",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "IPAK",
+      "symbol": "AVN",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AVN",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
       "tf": "M",
       "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HTL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -2081,6 +2060,55 @@
       "symbol": "ASHT",
       "tf": "M",
       "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "POWER",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MIRKS",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -2127,28 +2155,21 @@
       "book": false
     },
     {
-      "symbol": "MIRKS",
+      "symbol": "ICL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MIRKS",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MIRKS",
+      "symbol": "ICL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MIRKS",
+      "symbol": "ICL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -2165,27 +2186,6 @@
       "symbol": "ACPL",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ICL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ICL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ICL",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -2312,6 +2312,34 @@
       "symbol": "BNWM",
       "tf": "M",
       "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KOHTM",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -2386,69 +2414,6 @@
       "book": false
     },
     {
-      "symbol": "KOHTM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KOHTM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KOHTM",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KOHTM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GATI",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GATI",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DYNO",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DYNO",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DYNO",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "HRPL",
       "tf": "M",
       "list": "L3",
@@ -2463,34 +2428,6 @@
       "book": false
     },
     {
-      "symbol": "ZAHID",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ZAHID",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ZAHID",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ZAHID",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "ICCI",
       "tf": "W",
       "list": "L2",
@@ -2505,42 +2442,63 @@
       "book": false
     },
     {
-      "symbol": "ISL",
+      "symbol": "GATI",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ISL",
+      "symbol": "GATI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ZAHID",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ISL",
+      "symbol": "ZAHID",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "KOHE",
+      "symbol": "DYNO",
       "tf": "W",
-      "list": "L4",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "KOHE",
+      "symbol": "DYNO",
       "tf": "M",
-      "list": "L2",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "KOHE",
+      "symbol": "DYNO",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -2568,86 +2526,44 @@
       "book": false
     },
     {
-      "symbol": "PICT",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PICT",
+      "symbol": "KOHE",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "PICT",
+      "symbol": "KOHE",
       "tf": "M",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "PICT",
+      "symbol": "KOHE",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FLYNG",
+      "symbol": "ISL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FLYNG",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GHNI",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GHNI",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "LOADS",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "LOADS",
+      "symbol": "ISL",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "PIM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PIM",
+      "symbol": "ISL",
       "tf": "M",
-      "list": "L2",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -2659,6 +2575,90 @@
       "book": false
     },
     {
+      "symbol": "PIM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FLYNG",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FLYNG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PICT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHNI",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GHNI",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LOADS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "LOADS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "OML",
       "tf": "W",
       "list": "L2",
@@ -2697,125 +2697,6 @@
       "symbol": "IMAGE",
       "tf": "M",
       "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGTL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGTL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGTL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HINO",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HINO",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HINO",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HINO",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TGL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "TGL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGP",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGP",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AGP",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OLPM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OLPM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "OLPM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "JSML",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "JSML",
-      "tf": "M",
-      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -2827,6 +2708,125 @@
       "book": false
     },
     {
+      "symbol": "HINO",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGP",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TGL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "TGL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "OLPM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JSML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JSML",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "TATM",
       "tf": "W",
       "list": "L1",
@@ -2848,55 +2848,6 @@
       "book": false
     },
     {
-      "symbol": "ATRL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ATRL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ATRL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ITTEFAQ",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ITTEFAQ",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ITTEFAQ",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ITTEFAQ",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "IDEAL",
       "tf": "W",
       "list": "L2",
@@ -2912,41 +2863,6 @@
     },
     {
       "symbol": "IDEAL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAFI",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAFI",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAFI",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAFI",
-      "tf": "M",
-      "list": "L3",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAFI",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -2960,6 +2876,90 @@
       "book": false
     },
     {
+      "symbol": "ATRL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATRL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATRL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ITTEFAQ",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "CSAP",
       "tf": "W",
       "list": "L1",
@@ -3024,125 +3024,6 @@
     },
     {
       "symbol": "ANL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GWLC",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GWLC",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GWLC",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GWLC",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "LCI",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "IBLHL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "IBLHL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "IBLHL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "IBLHL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "UBDL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "UBDL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "UBDL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "UBDL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BERG",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BERG",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BERG",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BERG",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -3156,168 +3037,119 @@
       "book": false
     },
     {
-      "symbol": "GAL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GAL",
+      "symbol": "LCI",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GTYR",
+      "symbol": "GWLC",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GTYR",
+      "symbol": "GWLC",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GTYR",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CHCC",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CHCC",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CHCC",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CHCC",
-      "tf": "M",
-      "list": "L3",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CHCC",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GLAXO",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GLAXO",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "GLAXO",
+      "symbol": "GWLC",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GLAXO",
+      "symbol": "GWLC",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ASTM",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ASTM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "NETSOL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": false,
-      "book": true
-    },
-    {
-      "symbol": "NETSOL",
+      "symbol": "UBDL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "NETSOL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MRNS",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MRNS",
+      "symbol": "UBDL",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MRNS",
+      "symbol": "UBDL",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MRNS",
+      "symbol": "UBDL",
       "tf": "M",
-      "list": "L3",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "MRNS",
+      "symbol": "IBLHL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "IBLHL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BERG",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -3345,84 +3177,168 @@
       "book": false
     },
     {
-      "symbol": "PIOC",
+      "symbol": "GAL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "PIOC",
+      "symbol": "GAL",
       "tf": "M",
-      "list": "L2",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ATBA",
+      "symbol": "GTYR",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ATBA",
+      "symbol": "GTYR",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ATBA",
+      "symbol": "GTYR",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASTM",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ASTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CHCC",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ATBA",
+      "symbol": "CHCC",
       "tf": "M",
       "list": "L3",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ATBA",
+      "symbol": "CHCC",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ARCTM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ARCTM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "JATM",
+      "symbol": "GLAXO",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "JATM",
+      "symbol": "GLAXO",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "JATM",
+      "symbol": "GLAXO",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GLAXO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MRNS",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NETSOL",
+      "tf": "W",
+      "list": "L1",
+      "legacy": false,
+      "book": true
+    },
+    {
+      "symbol": "NETSOL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NETSOL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
@@ -3436,23 +3352,51 @@
       "book": false
     },
     {
-      "symbol": "ABOT",
+      "symbol": "ARCTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ARCTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIOC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PIOC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "JATM",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ABOT",
+      "symbol": "JATM",
       "tf": "W",
-      "list": "L6",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ABOT",
+      "symbol": "JATM",
       "tf": "M",
-      "list": "L4",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
@@ -3485,28 +3429,56 @@
       "book": false
     },
     {
-      "symbol": "HINOON",
+      "symbol": "ATBA",
       "tf": "W",
-      "list": "L2",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "HINOON",
+      "symbol": "ATBA",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "HINOON",
+      "symbol": "ATBA",
       "tf": "M",
-      "list": "L2",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "HINOON",
+      "symbol": "ATBA",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ATBA",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
+      "tf": "W",
+      "list": "L6",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ABOT",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -3534,6 +3506,34 @@
       "book": false
     },
     {
+      "symbol": "HINOON",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "BUXL",
       "tf": "W",
       "list": "L2",
@@ -3549,6 +3549,27 @@
     },
     {
       "symbol": "BUXL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIBLM",
       "tf": "M",
       "list": "L2",
       "legacy": true,
@@ -3576,55 +3597,6 @@
       "book": false
     },
     {
-      "symbol": "BIFO",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BIFO",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BIFO",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BIFO",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FIBLM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FIBLM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FIBLM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "SINDM",
       "tf": "W",
       "list": "L1",
@@ -3642,27 +3614,6 @@
       "symbol": "SINDM",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "COLG",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "COLG",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "COLG",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -3681,49 +3632,70 @@
       "book": false
     },
     {
-      "symbol": "GADT",
+      "symbol": "COLG",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GADT",
+      "symbol": "COLG",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "GADT",
+      "symbol": "COLG",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FECM",
+      "symbol": "BIFO",
       "tf": "W",
-      "list": "L2",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FECM",
+      "symbol": "BIFO",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FECM",
+      "symbol": "BIFO",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BIFO",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GADT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "GADT",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FECM",
+      "symbol": "GADT",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -3768,6 +3740,34 @@
       "symbol": "GOC",
       "tf": "M",
       "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FECM",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -3789,34 +3789,6 @@
       "symbol": "DAAG",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "APL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "APL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "APL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "APL",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -3887,55 +3859,6 @@
       "symbol": "PPP",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RUPL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RUPL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RUPL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SARC",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SARC",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SARC",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SARC",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -3961,63 +3884,140 @@
       "book": false
     },
     {
-      "symbol": "SRVI",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SRVI",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MFFL",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MFFL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MFFL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "MFFL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "STCL",
+      "symbol": "APL",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "STCL",
+      "symbol": "APL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
       "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "APL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RUPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SARC",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "CFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KPUS",
+      "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "STCL",
+      "symbol": "KPUS",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KPUS",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -4038,44 +4038,107 @@
       "book": false
     },
     {
-      "symbol": "KPUS",
+      "symbol": "MFFL",
       "tf": "W",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "KPUS",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KPUS",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SZTM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SZTM",
+      "symbol": "MFFL",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SZTM",
+      "symbol": "MFFL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "MFFL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SRVI",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SRVI",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "STCL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHCM",
       "tf": "M",
       "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HALEON",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -4094,69 +4157,6 @@
       "book": false
     },
     {
-      "symbol": "CFL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CFL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "CFL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHCM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHCM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHCM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HALEON",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HALEON",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HALEON",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "UDPL",
       "tf": "W",
       "list": "L1",
@@ -4179,6 +4179,34 @@
     },
     {
       "symbol": "UDPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "WAHN",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -4213,55 +4241,6 @@
       "book": false
     },
     {
-      "symbol": "WAHN",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAHN",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAHN",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "WAHN",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PKGS",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PKGS",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "PKGS",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "ZIL",
       "tf": "W",
       "list": "L1",
@@ -4276,6 +4255,27 @@
       "book": false
     },
     {
+      "symbol": "PKGS",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PKGS",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "PKGS",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "FHAM",
       "tf": "W",
       "list": "L1",
@@ -4298,34 +4298,6 @@
     },
     {
       "symbol": "FHAM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EXIDE",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EXIDE",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EXIDE",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "EXIDE",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -4360,28 +4332,28 @@
       "book": false
     },
     {
-      "symbol": "AGIL",
+      "symbol": "EXIDE",
       "tf": "W",
-      "list": "L2",
+      "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "AGIL",
+      "symbol": "EXIDE",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "AGIL",
+      "symbol": "EXIDE",
       "tf": "M",
       "list": "L1",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "AGIL",
+      "symbol": "EXIDE",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -4405,6 +4377,34 @@
       "symbol": "SURC",
       "tf": "M",
       "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -4508,6 +4508,34 @@
     },
     {
       "symbol": "BWHL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "DINT",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -4549,62 +4577,6 @@
       "book": false
     },
     {
-      "symbol": "DINT",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DINT",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DINT",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "DINT",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHFA",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHFA",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHFA",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHFA",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "SANSM",
       "tf": "W",
       "list": "L2",
@@ -4626,49 +4598,49 @@
       "book": false
     },
     {
-      "symbol": "FEROZ",
+      "symbol": "SHFA",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FEROZ",
+      "symbol": "SHFA",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FEROZ",
+      "symbol": "SHFA",
       "tf": "M",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "FEROZ",
+      "symbol": "SHFA",
       "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SITC",
+      "symbol": "ANTM",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SITC",
+      "symbol": "ANTM",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SITC",
+      "symbol": "ANTM",
       "tf": "M",
       "list": "L2",
       "legacy": true,
@@ -4696,6 +4668,27 @@
       "book": false
     },
     {
+      "symbol": "SITC",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SITC",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SITC",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "HAEL",
       "tf": "W",
       "list": "L1",
@@ -4717,23 +4710,30 @@
       "book": false
     },
     {
-      "symbol": "ANTM",
+      "symbol": "FEROZ",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ANTM",
+      "symbol": "FEROZ",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "ANTM",
+      "symbol": "FEROZ",
       "tf": "M",
-      "list": "L2",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FEROZ",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -4759,30 +4759,23 @@
       "book": false
     },
     {
-      "symbol": "SHSML",
+      "symbol": "BAFS",
       "tf": "W",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SHSML",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SHSML",
+      "symbol": "BAFS",
       "tf": "M",
-      "list": "L1",
+      "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "SHSML",
+      "symbol": "BAFS",
       "tf": "M",
-      "list": "L4",
+      "list": "L6",
       "legacy": true,
       "book": false
     },
@@ -4804,6 +4797,76 @@
       "symbol": "SNAI",
       "tf": "M",
       "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIMM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FIMM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SHSML",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "ISIL",
+      "tf": "M",
+      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -4871,97 +4934,6 @@
       "book": false
     },
     {
-      "symbol": "BAFS",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BAFS",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BAFS",
-      "tf": "M",
-      "list": "L6",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ISIL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ISIL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ISIL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "ISIL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FIMM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FIMM",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FRSM",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FRSM",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FRSM",
-      "tf": "M",
-      "list": "L3",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "FRSM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
       "symbol": "KCL",
       "tf": "W",
       "list": "L2",
@@ -4979,76 +4951,6 @@
       "symbol": "KCL",
       "tf": "M",
       "list": "L6",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AABS",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AABS",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AABS",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SASML",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SASML",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KHYT",
-      "tf": "W",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "KHYT",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BHAT",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BHAT",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "BHAT",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -5060,28 +4962,105 @@
       "book": false
     },
     {
-      "symbol": "NESTLE",
+      "symbol": "FRSM",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "NESTLE",
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L3",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "FRSM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KHYT",
+      "tf": "W",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "KHYT",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "NESTLE",
+      "symbol": "SASML",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SASML",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BHAT",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BHAT",
       "tf": "M",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "NESTLE",
+      "symbol": "BHAT",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "AHTM",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -5123,30 +5102,23 @@
       "book": false
     },
     {
-      "symbol": "AHTM",
+      "symbol": "AABS",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "AHTM",
+      "symbol": "AABS",
       "tf": "W",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "AHTM",
+      "symbol": "AABS",
       "tf": "M",
       "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "AHTM",
-      "tf": "M",
-      "list": "L4",
       "legacy": true,
       "book": false
     },
@@ -5165,21 +5137,49 @@
       "book": false
     },
     {
-      "symbol": "UPFL",
+      "symbol": "NESTLE",
       "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "UPFL",
+      "symbol": "NESTLE",
       "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "NESTLE",
+      "tf": "M",
       "list": "L4",
       "legacy": true,
       "book": false
     },
     {
       "symbol": "UPFL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "UPFL",
       "tf": "M",
       "list": "L2",
       "legacy": true,
@@ -5187,76 +5187,6 @@
     },
     {
       "symbol": "UPFL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SIEM",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "SIEM",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HPL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HPL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HPL",
-      "tf": "M",
-      "list": "L1",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "HPL",
-      "tf": "M",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RMPL",
-      "tf": "W",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RMPL",
-      "tf": "W",
-      "list": "L4",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RMPL",
-      "tf": "M",
-      "list": "L2",
-      "legacy": true,
-      "book": false
-    },
-    {
-      "symbol": "RMPL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
@@ -5270,6 +5200,62 @@
       "book": false
     },
     {
+      "symbol": "SIEM",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "SIEM",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "W",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "RMPL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BTL",
+      "tf": "M",
+      "list": "L2",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "BTL",
+      "tf": "M",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
       "symbol": "MSOT",
       "tf": "W",
       "list": "L2",
@@ -5291,14 +5277,28 @@
       "book": false
     },
     {
-      "symbol": "BTL",
-      "tf": "M",
+      "symbol": "HPL",
+      "tf": "W",
       "list": "L2",
       "legacy": true,
       "book": false
     },
     {
-      "symbol": "BTL",
+      "symbol": "HPL",
+      "tf": "W",
+      "list": "L4",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
+      "tf": "M",
+      "list": "L1",
+      "legacy": true,
+      "book": false
+    },
+    {
+      "symbol": "HPL",
       "tf": "M",
       "list": "L4",
       "legacy": true,
