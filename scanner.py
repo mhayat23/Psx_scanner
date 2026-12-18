@@ -344,39 +344,43 @@ def main():
     changes, errors, skipped = [], [], []
     processed = 0
     scan_time = pd.Timestamp.now(tz="Asia/Karachi")
-    for s in symbols:
-        try:
-            eod = fetch_eod(s)
-            stock_rows = {k: [] for k in STRATEGIES}
-            stock_legacy = {k: 0 for k in STRATEGIES}
-            stock_changes = []
-            any_timeframe = False
-            for tf in TIMEFRAMES:
-                bars, day = closed_resample(eod, tf, scan_time)
-                if len(bars) < 30:
-                    skipped.append({"symbol": s, "tf": tf, "expected_close": str(day.date())})
-                    continue
-                any_timeframe = True
-                old = legacy_setups(s, tf, bars, eod, day)
-                new = book_setups(s, tf, bars, eod, day)
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        futures = {pool.submit(fetch_eod, s): s for s in symbols}
+        for future in as_completed(futures):
+            s = futures[future]
+            try:
+                eod = future.result()
+                stock_rows = {k: [] for k in STRATEGIES}
+                stock_legacy = {k: 0 for k in STRATEGIES}
+                stock_changes = []
+                any_timeframe = False
+                for tf in TIMEFRAMES:
+                    bars, day = closed_resample(eod, tf, scan_time)
+                    if len(bars) < 30:
+                        skipped.append({"symbol": s, "tf": tf, "expected_close": str(day.date())})
+                        continue
+                    any_timeframe = True
+                    old = legacy_setups(s, tf, bars, eod, day)
+                    new = book_setups(s, tf, bars, eod, day)
+                    for k in STRATEGIES:
+                        stock_legacy[k] += len(old[k])
+                        if bool(old[k]) != bool(new[k]):
+                            stock_changes.append({"symbol": s, "tf": tf, "list": k,
+                                                  "legacy": bool(old[k]), "book": bool(new[k])})
+                        for row in new[k]:
+                            stock_rows[k].append(dict(row, list=k, candle_closed=str(day.date())))
+                if not any_timeframe:
+                    raise ValueError("Latest completed candle unavailable or insufficient history")
                 for k in STRATEGIES:
-                    stock_legacy[k] += len(old[k])
-                    if bool(old[k]) != bool(new[k]):
-                        stock_changes.append({"symbol": s, "tf": tf, "list": k,
-                                              "legacy": bool(old[k]), "book": bool(new[k])})
-                    for row in new[k]:
-                        stock_rows[k].append(dict(row, list=k, candle_closed=str(day.date())))
-            if not any_timeframe:
-                raise ValueError("Latest completed candle unavailable or insufficient history")
-            for k in STRATEGIES:
-                lists[k].extend(stock_rows[k])
-                legacy_counts[k] += stock_legacy[k]
-            changes.extend(stock_changes)
-            processed += 1
-        except Exception as e:
-            errors.append({"symbol": s, "error": str(e)})
-        finally:
-            time.sleep(REQUEST_SLEEP)
+                    lists[k].extend(stock_rows[k])
+                    legacy_counts[k] += stock_legacy[k]
+                changes.extend(stock_changes)
+                processed += 1
+            except Exception as e:
+                errors.append({"symbol": s, "error": str(e)})
+            if (processed + len(errors)) % 20 == 0:
+                print(f"Processed {processed + len(errors)}/{len(symbols)}", flush=True)
     if not processed:
         print("No stocks processed successfully:", json.dumps(errors))
         raise RuntimeError("All stock histories failed; existing output retained")
