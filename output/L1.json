@@ -1,8 +1,28 @@
 {
-  "generated_at": "2026-12-18T10:04:13.448764Z",
+  "generated_at": "2026-12-19T05:34:14.075307+00:00",
   "list": "L1",
-  "count": 161,
+  "count": 153,
   "rows": [
+    {
+      "symbol": "ITANZ",
+      "tf": "W",
+      "entry": 33.0,
+      "stop": 29.51,
+      "target": 40.11,
+      "rr": 2.04,
+      "dz_proximal": 33.0,
+      "dz_distal": 29.51,
+      "sz_target": 40.11,
+      "zone_height": 3.49,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": 0.0,
+      "formed": "2026-12-18",
+      "note": "direct entry candidate",
+      "list": "L1",
+      "candle_closed": "2026-12-18"
+    },
     {
       "symbol": "TPLP",
       "tf": "W",
@@ -17,29 +37,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -34.1,
+      "distance_pct": -32.68,
       "formed": "2026-04-03",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "TPLP",
-      "tf": "M",
-      "entry": 8.93,
-      "stop": 7.51,
-      "target": 37.13,
-      "rr": 19.86,
-      "dz_proximal": 8.93,
-      "dz_distal": 7.51,
-      "sz_target": 37.13,
-      "zone_height": 1.42,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -13.97,
-      "formed": "2026-05-31",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SPEL",
@@ -55,29 +57,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.7,
+      "distance_pct": -6.92,
       "formed": "2026-10-16",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "SPEL",
-      "tf": "M",
-      "entry": 11.99,
-      "stop": 10.19,
-      "target": 52.1,
-      "rr": 22.28,
-      "dz_proximal": 11.99,
-      "dz_distal": 10.19,
-      "sz_target": 52.1,
-      "zone_height": 1.8,
-      "small": true,
-      "base_candles": 3,
-      "wick_to_wick": true,
-      "distance_pct": -72.97,
-      "formed": "2023-06-30",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CNERGY",
@@ -93,10 +77,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.67,
+      "distance_pct": -23.63,
       "formed": "2026-07-03",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIBTL",
@@ -112,29 +97,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -29.76,
+      "distance_pct": -29.98,
       "formed": "2025-06-20",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "TREET",
-      "tf": "M",
-      "entry": 20.5,
-      "stop": 15.51,
-      "target": 30.5,
-      "rr": 2.0,
-      "dz_proximal": 20.5,
-      "dz_distal": 15.51,
-      "sz_target": 30.5,
-      "zone_height": 4.99,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -17.34,
-      "formed": "2025-05-31",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NCPL",
@@ -150,10 +117,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -36.05,
+      "distance_pct": -36.11,
       "formed": "2025-11-21",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NCPL",
@@ -169,10 +137,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -30.02,
+      "distance_pct": -41.51,
       "formed": "2025-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HUBC",
@@ -188,29 +157,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -33.22,
+      "distance_pct": -33.57,
       "formed": "2025-06-20",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "HUBC",
-      "tf": "M",
-      "entry": 142.97,
-      "stop": 125.0,
-      "target": 206.99,
-      "rr": 3.56,
-      "dz_proximal": 142.97,
-      "dz_distal": 125.0,
-      "sz_target": 206.99,
-      "zone_height": 17.97,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -30.92,
-      "formed": "2025-02-28",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SSGC",
@@ -226,10 +177,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.06,
+      "distance_pct": -3.6,
       "formed": "2026-04-03",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MLCF",
@@ -245,29 +197,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.26,
+      "distance_pct": -13.4,
       "formed": "2026-05-22",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "MLCF",
-      "tf": "M",
-      "entry": 35.75,
-      "stop": 31.5,
-      "target": 112.11,
-      "rr": 17.97,
-      "dz_proximal": 35.75,
-      "dz_distal": 31.5,
-      "sz_target": 112.11,
-      "zone_height": 4.25,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -64.35,
-      "formed": "2024-09-30",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PRL",
@@ -283,10 +217,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -55.17,
+      "distance_pct": -55.11,
       "formed": "2026-06-05",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PRL",
@@ -302,10 +237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -52.19,
+      "distance_pct": -52.44,
       "formed": "2026-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "OGDC",
@@ -321,10 +257,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -9.25,
+      "distance_pct": -10.25,
       "formed": "2025-11-14",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ORM",
@@ -343,7 +280,8 @@
       "distance_pct": -19.79,
       "formed": "2026-10-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MACFL",
@@ -359,10 +297,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -45.46,
+      "distance_pct": -45.26,
       "formed": "2026-03-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MACFL",
@@ -378,10 +317,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -62.64,
+      "distance_pct": -64.61,
       "formed": "2022-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FFL",
@@ -397,10 +337,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -61.0,
+      "distance_pct": -62.19,
       "formed": "2023-01-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "entry": 26.5,
+      "stop": 19.65,
+      "target": 650.0,
+      "rr": 91.02,
+      "dz_proximal": 26.5,
+      "dz_distal": 19.65,
+      "sz_target": 650.0,
+      "zone_height": 6.85,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -93.63,
+      "formed": "2019-10-31",
+      "note": "direct entry candidate",
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GCIL",
@@ -416,10 +377,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -63.43,
+      "distance_pct": -65.14,
       "formed": "2024-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAEL",
@@ -435,10 +397,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -10.78,
+      "distance_pct": -10.84,
       "formed": "2024-11-01",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BCL",
@@ -454,10 +417,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -33.0,
+      "distance_pct": -28.53,
       "formed": "2026-11-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PPL",
@@ -473,10 +437,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -62.45,
+      "distance_pct": -62.83,
       "formed": "2023-09-29",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FPJM",
@@ -492,10 +457,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -37.59,
+      "distance_pct": -37.17,
       "formed": "2026-05-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "QUICE",
@@ -511,10 +477,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -81.59,
+      "distance_pct": -84.08,
       "formed": "2021-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CPHL",
@@ -530,10 +497,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -47.11,
+      "distance_pct": -46.81,
       "formed": "2024-08-09",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "SEL",
+      "tf": "M",
+      "entry": 11.49,
+      "stop": 10.5,
+      "target": 27.52,
+      "rr": 16.19,
+      "dz_proximal": 11.49,
+      "dz_distal": 10.5,
+      "sz_target": 27.52,
+      "zone_height": 0.99,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -57.85,
+      "formed": "2024-05-31",
+      "note": "direct entry candidate",
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AIRLINK",
@@ -549,10 +537,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -76.3,
+      "distance_pct": -76.4,
       "formed": "2023-09-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AIRLINK",
@@ -568,10 +557,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -76.62,
+      "distance_pct": -79.4,
       "formed": "2023-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CWHC",
@@ -587,10 +577,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -3.53,
+      "distance_pct": -3.87,
       "formed": "2026-03-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CWHC",
@@ -606,10 +597,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -40.59,
+      "distance_pct": -50.12,
       "formed": "2025-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "PSO",
+      "tf": "W",
+      "entry": 175.4,
+      "stop": 156.0,
+      "target": 356.5,
+      "rr": 9.34,
+      "dz_proximal": 175.4,
+      "dz_distal": 156.0,
+      "sz_target": 356.5,
+      "zone_height": 19.4,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -49.48,
+      "formed": "2024-03-08",
+      "note": "direct entry candidate",
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PSO",
@@ -625,10 +637,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -50.96,
+      "distance_pct": -52.33,
       "formed": "2024-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DGKC",
@@ -644,10 +657,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -53.21,
+      "distance_pct": -54.85,
       "formed": "2024-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SEARL",
@@ -663,10 +677,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -26.02,
+      "distance_pct": -25.94,
       "formed": "2024-03-29",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SEARL",
@@ -682,10 +697,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -15.6,
+      "distance_pct": -22.12,
       "formed": "2024-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EPQL",
@@ -701,10 +717,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -0.4,
+      "distance_pct": -0.32,
       "formed": "2026-06-05",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FCEPL",
@@ -720,10 +737,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -28.73,
+      "distance_pct": -28.49,
       "formed": "2026-07-24",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NOVENTRA",
@@ -739,10 +757,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -0.85,
+      "distance_pct": -0.77,
       "formed": "2026-03-06",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NOVENTRA",
@@ -758,10 +777,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -53.46,
+      "distance_pct": -56.61,
       "formed": "2020-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EFERT",
@@ -777,10 +797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.5,
+      "distance_pct": -11.63,
       "formed": "2026-10-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZAL",
@@ -796,10 +817,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.91,
+      "distance_pct": -8.0,
       "formed": "2025-08-15",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EMCO",
@@ -815,10 +837,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.17,
+      "distance_pct": -35.27,
       "formed": "2020-08-14",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EMCO",
@@ -834,10 +857,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.19,
+      "distance_pct": -38.82,
       "formed": "2022-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FANM",
@@ -853,10 +877,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -42.72,
+      "distance_pct": -41.68,
       "formed": "2026-05-29",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NRL",
@@ -872,10 +897,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -7.08,
+      "distance_pct": -6.98,
       "formed": "2026-06-19",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NRL",
@@ -891,10 +917,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -7.08,
+      "distance_pct": -15.71,
       "formed": "2026-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SAZEW",
@@ -910,10 +937,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -5.01,
+      "distance_pct": -5.05,
       "formed": "2025-06-13",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SAZEW",
@@ -929,10 +957,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -95.93,
+      "distance_pct": -96.34,
       "formed": "2023-01-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "INIL",
@@ -948,10 +977,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -42.51,
+      "distance_pct": -46.83,
       "formed": "2023-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SYS",
@@ -967,10 +997,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.89,
+      "distance_pct": -7.12,
       "formed": "2025-06-13",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SYS",
@@ -986,48 +1017,51 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -25.34,
+      "distance_pct": -22.16,
       "formed": "2019-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
-      "symbol": "NRSL",
-      "tf": "M",
-      "entry": 16.75,
-      "stop": 12.35,
-      "target": 35.23,
-      "rr": 4.2,
-      "dz_proximal": 16.75,
-      "dz_distal": 12.35,
-      "sz_target": 35.23,
-      "zone_height": 4.4,
+      "symbol": "ASL",
+      "tf": "W",
+      "entry": 13.0,
+      "stop": 12.02,
+      "target": 15.45,
+      "rr": 2.5,
+      "dz_proximal": 13.0,
+      "dz_distal": 12.02,
+      "sz_target": 15.45,
+      "zone_height": 0.98,
       "small": true,
-      "base_candles": 2,
+      "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -52.14,
-      "formed": "2022-12-31",
+      "distance_pct": -9.03,
+      "formed": "2026-07-24",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RPL",
       "tf": "M",
       "entry": 11.8,
       "stop": 10.0,
-      "target": 16.0,
-      "rr": 2.33,
+      "target": 19.5,
+      "rr": 4.28,
       "dz_proximal": 11.8,
       "dz_distal": 10.0,
-      "sz_target": 16.0,
+      "sz_target": 19.5,
       "zone_height": 1.8,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -21.28,
+      "distance_pct": -27.78,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MWMP",
@@ -1043,10 +1077,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.32,
+      "distance_pct": -4.52,
       "formed": "2026-05-01",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIPL",
@@ -1062,10 +1097,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -15.07,
+      "distance_pct": -15.03,
       "formed": "2025-05-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIPL",
@@ -1081,10 +1117,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -15.07,
+      "distance_pct": -16.83,
       "formed": "2025-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SGF",
@@ -1100,10 +1137,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -24.04,
+      "distance_pct": -23.82,
       "formed": "2025-06-27",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GGGL",
@@ -1122,26 +1160,28 @@
       "distance_pct": -17.01,
       "formed": "2024-08-16",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DOL",
       "tf": "M",
       "entry": 18.06,
       "stop": 13.2,
-      "target": 29.12,
-      "rr": 2.28,
+      "target": 33.8,
+      "rr": 3.24,
       "dz_proximal": 18.06,
       "dz_distal": 13.2,
-      "sz_target": 29.12,
+      "sz_target": 33.8,
       "zone_height": 4.86,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -37.51,
+      "distance_pct": -39.98,
       "formed": "2019-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LIVEN",
@@ -1157,10 +1197,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.97,
+      "distance_pct": -23.4,
       "formed": "2026-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PREMA",
@@ -1176,10 +1217,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -54.31,
+      "distance_pct": -54.58,
       "formed": "2024-08-16",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SNGP",
@@ -1195,10 +1237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -17.83,
+      "distance_pct": -16.35,
       "formed": "2024-08-23",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SNGP",
@@ -1214,10 +1257,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -16.0,
+      "distance_pct": -23.03,
       "formed": "2024-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TOMCL",
@@ -1233,10 +1277,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -23.77,
+      "distance_pct": -24.29,
       "formed": "2023-02-10",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TOMCL",
@@ -1252,10 +1297,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -15.55,
+      "distance_pct": -23.21,
       "formed": "2023-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FABL",
@@ -1271,10 +1317,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.27,
+      "distance_pct": -4.67,
       "formed": "2026-05-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FABL",
@@ -1290,10 +1337,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -45.11,
+      "distance_pct": -45.32,
       "formed": "2024-12-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SYM",
@@ -1309,10 +1357,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -45.88,
+      "distance_pct": -45.77,
       "formed": "2024-08-02",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CPPL",
@@ -1328,10 +1377,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -1.88,
+      "distance_pct": -2.54,
       "formed": "2026-05-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UDLI",
@@ -1347,10 +1397,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -32.58,
+      "distance_pct": -33.52,
       "formed": "2025-08-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "QTECH",
@@ -1366,10 +1417,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -94.28,
+      "distance_pct": -94.43,
       "formed": "2019-10-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HTL",
@@ -1385,10 +1437,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -29.07,
+      "distance_pct": -29.28,
       "formed": "2023-09-29",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FTSM",
@@ -1404,10 +1457,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.33,
+      "distance_pct": -3.02,
       "formed": "2026-11-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FTSM",
@@ -1423,10 +1477,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -51.67,
+      "distance_pct": -55.49,
       "formed": "2025-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MUGHAL",
@@ -1442,29 +1497,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.7,
+      "distance_pct": -12.84,
       "formed": "2023-09-22",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "ICL",
-      "tf": "M",
-      "entry": 48.89,
-      "stop": 41.66,
-      "target": 132.56,
-      "rr": 11.57,
-      "dz_proximal": 48.89,
-      "dz_distal": 41.66,
-      "sz_target": 132.56,
-      "zone_height": 7.23,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -62.07,
-      "formed": "2024-10-31",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KTML",
@@ -1480,10 +1517,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.08,
+      "distance_pct": -19.91,
       "formed": "2020-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HCAR",
@@ -1499,10 +1537,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -47.82,
+      "distance_pct": -51.29,
       "formed": "2023-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHEZ",
@@ -1518,29 +1557,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -26.7,
+      "distance_pct": -25.56,
       "formed": "2026-11-06",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "SHEZ",
-      "tf": "M",
-      "entry": 259.0,
-      "stop": 202.01,
-      "target": 455.59,
-      "rr": 3.45,
-      "dz_proximal": 259.0,
-      "dz_distal": 202.01,
-      "sz_target": 455.59,
-      "zone_height": 56.99,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -32.2,
-      "formed": "2026-05-31",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FTMM",
@@ -1556,10 +1577,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.09,
+      "distance_pct": -12.31,
       "formed": "2026-10-02",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BNWM",
@@ -1575,10 +1597,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -52.65,
+      "distance_pct": -54.3,
       "formed": "2024-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KSBP",
@@ -1594,10 +1617,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -45.45,
+      "distance_pct": -46.85,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TCORP",
@@ -1613,10 +1637,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.03,
+      "distance_pct": -21.99,
       "formed": "2025-06-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KOHTM",
@@ -1632,10 +1657,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -39.0,
+      "distance_pct": -39.92,
       "formed": "2026-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DYNO",
@@ -1651,10 +1677,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.04,
+      "distance_pct": -10.83,
       "formed": "2024-02-16",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DYNO",
@@ -1670,10 +1697,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -42.52,
+      "distance_pct": -48.93,
       "formed": "2023-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ZAHID",
@@ -1689,10 +1717,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.59,
+      "distance_pct": -2.86,
       "formed": "2026-05-29",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZAHID",
@@ -1708,10 +1737,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -48.43,
+      "distance_pct": -47.14,
       "formed": "2025-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISL",
@@ -1727,10 +1757,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -39.98,
+      "distance_pct": -42.95,
       "formed": "2023-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PICT",
@@ -1746,10 +1777,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -25.27,
+      "distance_pct": -26.2,
       "formed": "2026-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GHNI",
@@ -1765,10 +1797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.35,
+      "distance_pct": -22.61,
       "formed": "2026-05-22",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "LOADS",
@@ -1784,10 +1817,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -36.56,
+      "distance_pct": -42.99,
       "formed": "2023-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IMAGE",
@@ -1803,10 +1837,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -33.69,
+      "distance_pct": -35.37,
       "formed": "2024-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGTL",
@@ -1822,10 +1857,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -9.06,
+      "distance_pct": -3.25,
       "formed": "2026-10-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HINO",
@@ -1841,10 +1877,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -0.65,
+      "distance_pct": -1.06,
       "formed": "2026-03-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HINO",
@@ -1860,10 +1897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -14.98,
+      "distance_pct": -13.34,
       "formed": "2024-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGP",
@@ -1879,10 +1917,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -65.59,
+      "distance_pct": -66.61,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TATM",
@@ -1898,29 +1937,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -16.95,
+      "distance_pct": -16.24,
       "formed": "2026-04-03",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TATM",
       "tf": "M",
       "entry": 22.49,
       "stop": 18.37,
-      "target": 134.22,
-      "rr": 27.12,
+      "target": 168.62,
+      "rr": 35.47,
       "dz_proximal": 22.49,
       "dz_distal": 18.37,
-      "sz_target": 134.22,
+      "sz_target": 168.62,
       "zone_height": 4.12,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -80.84,
+      "distance_pct": -83.62,
       "formed": "2019-08-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ATRL",
@@ -1936,10 +1977,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -5.78,
+      "distance_pct": -6.03,
       "formed": "2026-02-27",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ATRL",
@@ -1955,10 +1997,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.62,
+      "distance_pct": -20.25,
       "formed": "2025-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ITTEFAQ",
@@ -1974,10 +2017,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -19.87,
+      "distance_pct": -20.39,
       "formed": "2024-08-16",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ITTEFAQ",
@@ -1993,10 +2037,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -27.81,
+      "distance_pct": -31.1,
       "formed": "2023-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAFI",
@@ -2012,10 +2057,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.76,
+      "distance_pct": -4.7,
       "formed": "2024-07-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CSAP",
@@ -2031,10 +2077,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -24.23,
+      "distance_pct": -24.44,
       "formed": "2024-06-14",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GWLC",
@@ -2050,29 +2097,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -37.07,
+      "distance_pct": -36.69,
       "formed": "2024-10-11",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "GWLC",
-      "tf": "M",
-      "entry": 24.77,
-      "stop": 22.3,
-      "target": 59.7,
-      "rr": 14.14,
-      "dz_proximal": 24.77,
-      "dz_distal": 22.3,
-      "sz_target": 59.7,
-      "zone_height": 2.47,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -43.32,
-      "formed": "2024-04-30",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBLHL",
@@ -2088,10 +2117,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.6,
+      "distance_pct": -26.55,
       "formed": "2024-10-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UBDL",
@@ -2107,10 +2137,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -41.21,
+      "distance_pct": -40.9,
       "formed": "2024-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BERG",
@@ -2126,10 +2157,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -5.18,
+      "distance_pct": -4.65,
       "formed": "2026-04-03",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GTYR",
@@ -2145,10 +2177,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.93,
+      "distance_pct": -10.78,
       "formed": "2023-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CHCC",
@@ -2164,29 +2197,31 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -37.82,
+      "distance_pct": -38.46,
       "formed": "2024-08-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GLAXO",
       "tf": "W",
-      "entry": 329.75,
-      "stop": 303.3,
+      "entry": 332.98,
+      "stop": 299.51,
       "target": 412.43,
-      "rr": 3.13,
-      "dz_proximal": 329.75,
-      "dz_distal": 303.3,
+      "rr": 2.37,
+      "dz_proximal": 332.98,
+      "dz_distal": 299.51,
       "sz_target": 412.43,
-      "zone_height": 26.45,
+      "zone_height": 33.47,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.83,
-      "formed": "2026-03-20",
+      "distance_pct": -0.13,
+      "formed": "2026-04-03",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ASTM",
@@ -2202,10 +2237,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -60.31,
+      "distance_pct": -59.48,
       "formed": "2026-06-12",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MRNS",
@@ -2221,10 +2257,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -14.66,
+      "distance_pct": -16.33,
       "formed": "2025-06-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MRNS",
@@ -2240,10 +2277,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -20.71,
+      "distance_pct": -27.53,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ATBA",
@@ -2259,48 +2297,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.22,
+      "distance_pct": -1.1,
       "formed": "2022-10-07",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ATBA",
       "tf": "M",
-      "entry": 160.0,
-      "stop": 140.0,
+      "entry": 166.38,
+      "stop": 148.0,
       "target": 275.0,
-      "rr": 5.75,
-      "dz_proximal": 160.0,
-      "dz_distal": 140.0,
+      "rr": 5.91,
+      "dz_proximal": 166.38,
+      "dz_distal": 148.0,
       "sz_target": 275.0,
-      "zone_height": 20.0,
+      "zone_height": 18.38,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.6,
-      "formed": "2022-10-31",
+      "distance_pct": -0.44,
+      "formed": "2023-01-31",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "ARCTM",
-      "tf": "M",
-      "entry": 34.52,
-      "stop": 24.15,
-      "target": 66.0,
-      "rr": 3.04,
-      "dz_proximal": 34.52,
-      "dz_distal": 24.15,
-      "sz_target": 66.0,
-      "zone_height": 10.37,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -30.28,
-      "formed": "2026-04-30",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JATM",
@@ -2316,10 +2337,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -29.66,
+      "distance_pct": -31.13,
       "formed": "2026-10-02",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ABOT",
@@ -2335,29 +2357,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -10.6,
+      "distance_pct": -9.9,
       "formed": "2026-09-25",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "HINOON",
-      "tf": "M",
-      "entry": 409.99,
-      "stop": 337.0,
-      "target": 1119.0,
-      "rr": 9.71,
-      "dz_proximal": 409.99,
-      "dz_distal": 337.0,
-      "sz_target": 1119.0,
-      "zone_height": 72.99,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -57.29,
-      "formed": "2023-08-31",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIFO",
@@ -2373,10 +2377,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -40.15,
+      "distance_pct": -40.14,
       "formed": "2023-03-24",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIFO",
@@ -2392,10 +2397,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -35.03,
+      "distance_pct": -40.66,
       "formed": "2023-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SINDM",
@@ -2411,10 +2417,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -59.05,
+      "distance_pct": -57.82,
       "formed": "2026-07-24",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "LPGL",
@@ -2430,29 +2437,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -19.23,
+      "distance_pct": -20.17,
       "formed": "2026-03-06",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "FECM",
-      "tf": "M",
-      "entry": 8.99,
-      "stop": 5.35,
-      "target": 20.05,
-      "rr": 3.04,
-      "dz_proximal": 8.99,
-      "dz_distal": 5.35,
-      "sz_target": 20.05,
-      "zone_height": 3.64,
-      "small": true,
-      "base_candles": 3,
-      "wick_to_wick": true,
-      "distance_pct": -53.9,
-      "formed": "2025-02-28",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DAAG",
@@ -2468,10 +2457,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -55.14,
+      "distance_pct": -54.09,
       "formed": "2026-04-10",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MFFL",
@@ -2487,10 +2477,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -40.41,
+      "distance_pct": -39.63,
       "formed": "2022-06-10",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MFFL",
@@ -2506,10 +2497,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -36.24,
+      "distance_pct": -41.1,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "STCL",
@@ -2525,10 +2517,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -1.4,
+      "distance_pct": -5.15,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DADX",
@@ -2544,10 +2537,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -26.32,
+      "distance_pct": -24.83,
       "formed": "2026-07-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KPUS",
@@ -2563,29 +2557,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -20.45,
+      "distance_pct": -20.83,
       "formed": "2026-10-09",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "SZTM",
-      "tf": "W",
-      "entry": 93.0,
-      "stop": 76.05,
-      "target": 140.0,
-      "rr": 2.77,
-      "dz_proximal": 93.0,
-      "dz_distal": 76.05,
-      "sz_target": 140.0,
-      "zone_height": 16.95,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -33.57,
-      "formed": "2026-09-25",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HALEON",
@@ -2604,7 +2580,28 @@
       "distance_pct": -70.21,
       "formed": "2024-04-05",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "UDPL",
+      "tf": "W",
+      "entry": 83.95,
+      "stop": 75.05,
+      "target": 116.1,
+      "rr": 3.61,
+      "dz_proximal": 83.95,
+      "dz_distal": 75.05,
+      "sz_target": 116.1,
+      "zone_height": 8.9,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -8.65,
+      "formed": "2025-09-05",
+      "note": "direct entry candidate",
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAHN",
@@ -2620,10 +2617,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -18.98,
+      "distance_pct": -18.69,
       "formed": "2024-04-19",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAHN",
@@ -2639,10 +2637,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -15.06,
+      "distance_pct": -15.85,
       "formed": "2024-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PKGS",
@@ -2658,10 +2657,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -46.18,
+      "distance_pct": -47.89,
       "formed": "2020-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ZIL",
@@ -2680,7 +2680,8 @@
       "distance_pct": -7.84,
       "formed": "2026-12-04",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FHAM",
@@ -2696,10 +2697,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -42.07,
+      "distance_pct": -41.66,
       "formed": "2024-11-01",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EXIDE",
@@ -2715,10 +2717,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.28,
+      "distance_pct": -1.42,
       "formed": "2024-03-15",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EXIDE",
@@ -2734,29 +2737,31 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -37.99,
+      "distance_pct": -42.0,
       "formed": "2023-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKD",
       "tf": "M",
       "entry": 73.9,
       "stop": 63.0,
-      "target": 110.2,
-      "rr": 3.33,
+      "target": 180.0,
+      "rr": 9.73,
       "dz_proximal": 73.9,
       "dz_distal": 63.0,
-      "sz_target": 110.2,
+      "sz_target": 180.0,
       "zone_height": 10.9,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -31.89,
+      "distance_pct": -35.94,
       "formed": "2024-10-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGIL",
@@ -2772,10 +2777,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -28.61,
+      "distance_pct": -32.65,
       "formed": "2024-10-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GVGL",
@@ -2791,10 +2797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.83,
+      "distance_pct": -4.98,
       "formed": "2025-02-14",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GVGL",
@@ -2810,10 +2817,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.23,
+      "distance_pct": -11.87,
       "formed": "2024-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ECOP",
@@ -2829,10 +2837,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -60.19,
+      "distance_pct": -62.67,
       "formed": "2024-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FEROZ",
@@ -2848,10 +2857,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -57.58,
+      "distance_pct": -57.05,
       "formed": "2023-09-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HAEL",
@@ -2867,10 +2877,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -28.89,
+      "distance_pct": -29.46,
       "formed": "2026-03-20",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OTSU",
@@ -2886,10 +2897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -18.89,
+      "distance_pct": -19.0,
       "formed": "2026-09-18",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHSML",
@@ -2908,26 +2920,28 @@
       "distance_pct": -41.22,
       "formed": "2023-11-17",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHSML",
       "tf": "M",
       "entry": 94.2,
       "stop": 70.09,
-      "target": 365.0,
-      "rr": 11.23,
+      "target": 415.0,
+      "rr": 13.31,
       "dz_proximal": 94.2,
       "dz_distal": 70.09,
-      "sz_target": 365.0,
+      "sz_target": 415.0,
       "zone_height": 24.11,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -72.01,
+      "distance_pct": -74.87,
       "formed": "2020-03-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SNAI",
@@ -2943,10 +2957,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.19,
+      "distance_pct": -27.76,
       "formed": "2025-05-31",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISIL",
@@ -2962,10 +2977,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -71.32,
+      "distance_pct": -72.24,
       "formed": "2022-11-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FRSM",
@@ -2981,10 +2997,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.63,
+      "distance_pct": -3.72,
       "formed": "2025-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KHYT",
@@ -3000,10 +3017,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.46,
+      "distance_pct": -7.43,
       "formed": "2026-06-05",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CCM",
@@ -3019,10 +3037,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -5.01,
+      "distance_pct": -4.32,
       "formed": "2026-06-30",
       "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HPL",
@@ -3038,29 +3057,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -64.51,
+      "distance_pct": -65.0,
       "formed": "2024-04-30",
       "note": "direct entry candidate",
-      "list": "L1"
-    },
-    {
-      "symbol": "REWM",
-      "tf": "W",
-      "entry": 149.0,
-      "stop": 136.02,
-      "target": 175.1,
-      "rr": 2.01,
-      "dz_proximal": 149.0,
-      "dz_distal": 136.02,
-      "sz_target": 175.1,
-      "zone_height": 12.98,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -12.34,
-      "formed": "2026-01-02",
-      "note": "direct entry candidate",
-      "list": "L1"
+      "list": "L1",
+      "candle_closed": "2026-11-30"
     }
   ]
 }

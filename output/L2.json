@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18T10:04:13.448764Z",
+  "generated_at": "2026-12-19T05:34:14.075307+00:00",
   "list": "L2",
-  "count": 290,
+  "count": 292,
   "rows": [
     {
       "symbol": "FPRM",
@@ -17,10 +17,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -24.24,
+      "distance_pct": -24.2,
       "formed": "2026-03-13",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FPRM",
@@ -36,10 +37,51 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.11,
+      "distance_pct": -30.16,
       "formed": "2026-10-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "TPLP",
+      "tf": "M",
+      "entry": 11.18,
+      "stop": 6.26,
+      "target": 37.13,
+      "rr": 5.27,
+      "dz_proximal": 11.18,
+      "dz_distal": 6.26,
+      "sz_target": 37.13,
+      "zone_height": 4.92,
+      "small": false,
+      "base_candles": 3,
+      "wick_to_wick": true,
+      "distance_pct": -18.27,
+      "formed": "2025-07-31",
+      "note": "zone not small: manual review",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SPEL",
+      "tf": "M",
+      "entry": 44.49,
+      "stop": 38.0,
+      "target": 52.1,
+      "rr": 1.17,
+      "dz_proximal": 44.49,
+      "dz_distal": 38.0,
+      "sz_target": 52.1,
+      "zone_height": 6.49,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -8.38,
+      "formed": "2026-10-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CNERGY",
@@ -55,10 +97,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -22.12,
+      "distance_pct": -25.04,
       "formed": "2026-03-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PIBTL",
@@ -74,10 +117,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -24.88,
+      "distance_pct": -28.65,
       "formed": "2025-06-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TREET",
@@ -93,10 +137,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.79,
+      "distance_pct": -3.17,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "TREET",
+      "tf": "M",
+      "entry": 25.38,
+      "stop": 20.03,
+      "target": 30.5,
+      "rr": 0.96,
+      "dz_proximal": 25.38,
+      "dz_distal": 20.03,
+      "sz_target": 30.5,
+      "zone_height": 5.35,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -11.1,
+      "formed": "2026-10-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JVDC",
@@ -112,10 +177,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.74,
+      "distance_pct": -2.92,
       "formed": "2026-10-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "JVDC",
@@ -131,10 +197,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -49.26,
+      "distance_pct": -50.89,
       "formed": "2025-06-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FCCL",
@@ -150,10 +217,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.95,
+      "distance_pct": -11.44,
       "formed": "2026-05-22",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FCCL",
@@ -169,10 +237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.6,
+      "distance_pct": -8.92,
       "formed": "2026-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAVESAPP",
@@ -188,29 +257,31 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -7.19,
+      "distance_pct": -6.49,
       "formed": "2023-10-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAVESAPP",
       "tf": "M",
-      "entry": 5.3,
-      "stop": 2.11,
+      "entry": 6.98,
+      "stop": 6.25,
       "target": 8.15,
-      "rr": 0.89,
-      "dz_proximal": 5.3,
-      "dz_distal": 2.11,
+      "rr": 1.6,
+      "dz_proximal": 6.98,
+      "dz_distal": 6.25,
       "sz_target": 8.15,
-      "zone_height": 3.19,
-      "small": false,
-      "base_candles": 2,
+      "zone_height": 0.73,
+      "small": true,
+      "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -20.66,
-      "formed": "2019-10-31",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "distance_pct": -1.13,
+      "formed": "2024-04-30",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SMCPL",
@@ -226,10 +297,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -20.4,
+      "distance_pct": -17.07,
       "formed": "2026-11-06",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SMCPL",
@@ -245,10 +317,51 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -63.33,
+      "distance_pct": -55.76,
       "formed": "2025-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "TPLRF1",
+      "tf": "M",
+      "entry": 8.79,
+      "stop": 7.5,
+      "target": 9.3,
+      "rr": 0.4,
+      "dz_proximal": 8.79,
+      "dz_distal": 7.5,
+      "sz_target": 9.3,
+      "zone_height": 1.29,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -1.01,
+      "formed": "2026-04-30",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "HUBC",
+      "tf": "M",
+      "entry": 142.97,
+      "stop": 125.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 142.97,
+      "dz_distal": 125.0,
+      "sz_target": null,
+      "zone_height": 17.97,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -32.09,
+      "formed": "2025-02-28",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SSGC",
@@ -264,10 +377,31 @@
       "small": false,
       "base_candles": 6,
       "wick_to_wick": true,
-      "distance_pct": -50.62,
+      "distance_pct": -56.75,
       "formed": "2022-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "MLCF",
+      "tf": "M",
+      "entry": 100.8,
+      "stop": 71.0,
+      "target": 112.11,
+      "rr": 0.38,
+      "dz_proximal": 100.8,
+      "dz_distal": 71.0,
+      "sz_target": 112.11,
+      "zone_height": 29.8,
+      "small": false,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -5.81,
+      "formed": "2026-04-30",
+      "note": "zone not small: manual review",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "OGDC",
@@ -283,10 +417,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -21.4,
+      "distance_pct": -28.54,
       "formed": "2025-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ORM",
@@ -302,10 +437,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -19.79,
+      "distance_pct": -30.93,
       "formed": "2026-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "BNL",
+      "tf": "W",
+      "entry": 5.36,
+      "stop": 4.84,
+      "target": 5.51,
+      "rr": 0.29,
+      "dz_proximal": 5.36,
+      "dz_distal": 4.84,
+      "sz_target": 5.51,
+      "zone_height": 0.52,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -0.37,
+      "formed": "2026-10-16",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FFL",
@@ -321,10 +477,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -32.86,
+      "distance_pct": -33.66,
       "formed": "2024-08-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SSOM",
@@ -340,29 +497,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -38.83,
+      "distance_pct": -34.45,
       "formed": "2026-09-25",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "SSOM",
-      "tf": "M",
-      "entry": 524.0,
-      "stop": 385.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 524.0,
-      "dz_distal": 385.0,
-      "sz_target": null,
-      "zone_height": 139.0,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -33.08,
-      "formed": "2026-04-30",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GCIL",
@@ -378,10 +517,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.21,
+      "distance_pct": -8.18,
       "formed": "2026-02-27",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EPCL",
@@ -397,10 +537,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.05,
+      "distance_pct": -3.02,
       "formed": "2026-10-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EPCL",
@@ -419,7 +560,8 @@
       "distance_pct": -7.2,
       "formed": "2019-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BPL",
@@ -435,10 +577,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -72.05,
+      "distance_pct": -72.11,
       "formed": "2026-03-13",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BPL",
@@ -454,10 +597,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -42.76,
+      "distance_pct": -52.05,
       "formed": "2026-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FFC",
@@ -473,10 +617,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -4.67,
+      "distance_pct": -4.68,
       "formed": "2026-10-09",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FFC",
@@ -492,29 +637,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -4.76,
+      "distance_pct": -4.48,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
-    },
-    {
-      "symbol": "BCL",
-      "tf": "M",
-      "entry": 88.52,
-      "stop": 62.0,
-      "target": 115.0,
-      "rr": 1.0,
-      "dz_proximal": 88.52,
-      "dz_distal": 62.0,
-      "sz_target": 115.0,
-      "zone_height": 26.52,
-      "small": false,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -20.65,
-      "formed": "2026-11-30",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GGL",
@@ -530,29 +657,31 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -5.13,
+      "distance_pct": -4.42,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GGL",
       "tf": "M",
       "entry": 19.6,
       "stop": 17.01,
-      "target": 21.2,
-      "rr": 0.62,
+      "target": 21.66,
+      "rr": 0.8,
       "dz_proximal": 19.6,
       "dz_distal": 17.01,
-      "sz_target": 21.2,
+      "sz_target": 21.66,
       "zone_height": 2.59,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.4,
+      "distance_pct": -8.5,
       "formed": "2026-05-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PPL",
@@ -568,10 +697,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -3.74,
+      "distance_pct": -11.51,
       "formed": "2025-08-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "THCCL",
@@ -587,10 +717,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.08,
+      "distance_pct": -3.85,
       "formed": "2026-07-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "THCCL",
@@ -606,10 +737,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -11.3,
+      "distance_pct": -17.98,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SLGL",
@@ -625,29 +757,31 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -40.0,
+      "distance_pct": -40.12,
       "formed": "2024-07-05",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FPJM",
       "tf": "M",
       "entry": 9.95,
       "stop": 4.82,
-      "target": 17.01,
-      "rr": 1.38,
+      "target": null,
+      "rr": null,
       "dz_proximal": 9.95,
       "dz_distal": 4.82,
-      "sz_target": 17.01,
+      "sz_target": null,
       "zone_height": 5.13,
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -25.19,
+      "distance_pct": -44.94,
       "formed": "2026-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "QUICE",
@@ -663,10 +797,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -2.98,
+      "distance_pct": -2.76,
       "formed": "2026-03-27",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SEL",
@@ -682,29 +817,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -3.55,
+      "distance_pct": -1.68,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
-    },
-    {
-      "symbol": "SEL",
-      "tf": "M",
-      "entry": 11.49,
-      "stop": 10.5,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 11.49,
-      "dz_distal": 10.5,
-      "sz_target": null,
-      "zone_height": 0.99,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -62.94,
-      "formed": "2024-05-31",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MARI",
@@ -720,29 +837,31 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -1.48,
+      "distance_pct": -1.55,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MARI",
       "tf": "M",
-      "entry": 674.9,
-      "stop": 539.13,
-      "target": 693.01,
-      "rr": 0.13,
-      "dz_proximal": 674.9,
-      "dz_distal": 539.13,
-      "sz_target": 693.01,
-      "zone_height": 135.77,
+      "entry": 692.0,
+      "stop": 614.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 692.0,
+      "dz_distal": 614.0,
+      "sz_target": null,
+      "zone_height": 78.0,
       "small": true,
-      "base_candles": 4,
+      "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.01,
-      "formed": "2025-08-31",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "distance_pct": -3.64,
+      "formed": "2026-04-30",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TELE",
@@ -758,29 +877,31 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -70.9,
+      "distance_pct": -70.68,
       "formed": "2020-10-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TELE",
       "tf": "M",
       "entry": 1.85,
       "stop": 0.65,
-      "target": 7.4,
-      "rr": 4.62,
+      "target": 10.55,
+      "rr": 7.25,
       "dz_proximal": 1.85,
       "dz_distal": 0.65,
-      "sz_target": 7.4,
+      "sz_target": 10.55,
       "zone_height": 1.2,
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -72.39,
+      "distance_pct": -75.13,
       "formed": "2019-08-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WASL",
@@ -796,10 +917,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.97,
+      "distance_pct": -8.11,
       "formed": "2026-07-10",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WASL",
@@ -815,29 +937,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.16,
+      "distance_pct": -21.66,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
-    },
-    {
-      "symbol": "PSO",
-      "tf": "W",
-      "entry": 348.22,
-      "stop": 337.58,
-      "target": 356.5,
-      "rr": 0.78,
-      "dz_proximal": 348.22,
-      "dz_distal": 337.58,
-      "sz_target": 356.5,
-      "zone_height": 10.64,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -0.08,
-      "formed": "2026-09-18",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAVES",
@@ -853,10 +957,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.14,
+      "distance_pct": -7.36,
       "formed": "2025-05-16",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DGKC",
@@ -872,10 +977,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.62,
+      "distance_pct": -5.27,
       "formed": "2026-10-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DCL",
@@ -891,29 +997,31 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -7.48,
+      "distance_pct": -7.19,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DCL",
       "tf": "M",
       "entry": 8.9,
       "stop": 6.61,
-      "target": 10.51,
-      "rr": 0.7,
+      "target": 12.11,
+      "rr": 1.4,
       "dz_proximal": 8.9,
       "dz_distal": 6.61,
-      "sz_target": 10.51,
+      "sz_target": 12.11,
       "zone_height": 2.29,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.48,
+      "distance_pct": -23.21,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DCR",
@@ -929,10 +1037,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -1.44,
+      "distance_pct": -1.32,
       "formed": "2026-02-27",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DCR",
@@ -948,10 +1057,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.09,
+      "distance_pct": -6.5,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EPQL",
@@ -967,10 +1077,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.8,
+      "distance_pct": -0.88,
       "formed": "2026-10-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FCEPL",
@@ -986,10 +1097,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -53.42,
+      "distance_pct": -56.03,
       "formed": "2024-09-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EFERT",
@@ -1005,10 +1117,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.5,
+      "distance_pct": -9.42,
       "formed": "2026-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GATM",
@@ -1024,10 +1137,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.58,
+      "distance_pct": -8.22,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "GATM",
+      "tf": "M",
+      "entry": 21.95,
+      "stop": 19.76,
+      "target": 25.49,
+      "rr": 1.62,
+      "dz_proximal": 21.95,
+      "dz_distal": 19.76,
+      "sz_target": 25.49,
+      "zone_height": 2.19,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -4.9,
+      "formed": "2026-10-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FANM",
@@ -1043,10 +1177,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -42.25,
+      "distance_pct": -55.08,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "INIL",
@@ -1062,10 +1197,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -2.3,
+      "distance_pct": -2.27,
       "formed": "2024-03-01",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NML",
@@ -1081,10 +1217,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -5.85,
+      "distance_pct": -4.1,
       "formed": "2025-05-09",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NML",
@@ -1100,10 +1237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -53.88,
+      "distance_pct": -57.11,
       "formed": "2023-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ENGROH",
@@ -1119,10 +1257,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -8.38,
+      "distance_pct": -8.72,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ENGROH",
@@ -1138,29 +1277,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.84,
+      "distance_pct": -34.93,
       "formed": "2025-06-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
-    },
-    {
-      "symbol": "ASL",
-      "tf": "W",
-      "entry": 13.0,
-      "stop": 12.02,
-      "target": 14.25,
-      "rr": 1.28,
-      "dz_proximal": 13.0,
-      "dz_distal": 12.02,
-      "sz_target": 14.25,
-      "zone_height": 0.98,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -8.45,
-      "formed": "2026-07-24",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ASL",
@@ -1176,10 +1297,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -5.28,
+      "distance_pct": -14.55,
       "formed": "2025-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NRSL",
@@ -1198,7 +1320,28 @@
       "distance_pct": -1.43,
       "formed": "2026-07-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "NRSL",
+      "tf": "M",
+      "entry": 16.75,
+      "stop": 12.35,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 16.75,
+      "dz_distal": 12.35,
+      "sz_target": null,
+      "zone_height": 4.4,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -53.95,
+      "formed": "2022-12-31",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "RPL",
@@ -1214,10 +1357,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -1.27,
+      "distance_pct": -0.54,
       "formed": "2026-03-20",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FEM",
@@ -1233,10 +1377,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.73,
+      "distance_pct": -2.95,
       "formed": "2026-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FEM",
@@ -1252,29 +1397,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -29.19,
+      "distance_pct": -37.06,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MWMP",
       "tf": "M",
-      "entry": 21.77,
-      "stop": 16.3,
-      "target": 64.11,
-      "rr": 7.74,
-      "dz_proximal": 21.77,
-      "dz_distal": 16.3,
-      "sz_target": 64.11,
-      "zone_height": 5.47,
-      "small": false,
+      "entry": 59.0,
+      "stop": 48.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 59.0,
+      "dz_distal": 48.0,
+      "sz_target": null,
+      "zone_height": 11.0,
+      "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -61.81,
-      "formed": "2025-06-30",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "distance_pct": -16.29,
+      "formed": "2026-04-30",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SGF",
@@ -1290,10 +1437,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -18.77,
+      "distance_pct": -21.05,
       "formed": "2025-06-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GGGL",
@@ -1309,10 +1457,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -11.69,
+      "distance_pct": -12.71,
       "formed": "2024-04-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DOL",
@@ -1328,29 +1477,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.92,
+      "distance_pct": -6.53,
       "formed": "2026-05-01",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "LIVEN",
       "tf": "W",
       "entry": 35.1,
       "stop": 29.0,
-      "target": 43.71,
-      "rr": 1.41,
+      "target": 135.05,
+      "rr": 16.39,
       "dz_proximal": 35.1,
       "dz_distal": 29.0,
-      "sz_target": 43.71,
+      "sz_target": 135.05,
       "zone_height": 6.1,
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -18.39,
+      "distance_pct": -20.06,
       "formed": "2026-11-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ILP",
@@ -1366,10 +1517,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -16.38,
+      "distance_pct": -16.18,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ILP",
@@ -1385,29 +1537,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -59.58,
+      "distance_pct": -59.95,
       "formed": "2023-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PREMA",
       "tf": "M",
       "entry": 16.48,
       "stop": 12.4,
-      "target": 31.0,
-      "rr": 3.56,
+      "target": 36.37,
+      "rr": 4.87,
       "dz_proximal": 16.48,
       "dz_distal": 12.4,
-      "sz_target": 31.0,
+      "sz_target": 36.37,
       "zone_height": 4.08,
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -44.02,
+      "distance_pct": -47.47,
       "formed": "2024-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LUCK",
@@ -1423,10 +1577,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -1.83,
+      "distance_pct": -1.93,
       "formed": "2026-10-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "LUCK",
@@ -1442,10 +1597,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.41,
+      "distance_pct": -10.21,
       "formed": "2025-07-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SYM",
@@ -1461,10 +1617,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -57.25,
+      "distance_pct": -60.61,
       "formed": "2024-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FATIMA",
@@ -1480,10 +1637,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -0.54,
+      "distance_pct": -0.87,
       "formed": "2026-06-05",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FATIMA",
@@ -1499,10 +1657,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -76.37,
+      "distance_pct": -76.42,
       "formed": "2023-01-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHDT",
@@ -1518,29 +1677,31 @@
       "small": false,
       "base_candles": 6,
       "wick_to_wick": true,
-      "distance_pct": -36.61,
+      "distance_pct": -36.33,
       "formed": "2025-05-09",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
-      "symbol": "UDLI",
+      "symbol": "CPPL",
       "tf": "M",
-      "entry": 9.44,
-      "stop": 6.91,
-      "target": 16.24,
-      "rr": 2.69,
-      "dz_proximal": 9.44,
-      "dz_distal": 6.91,
-      "sz_target": 16.24,
-      "zone_height": 2.53,
-      "small": false,
-      "base_candles": 1,
+      "entry": 85.0,
+      "stop": 65.0,
+      "target": 105.0,
+      "rr": 1.0,
+      "dz_proximal": 85.0,
+      "dz_distal": 65.0,
+      "sz_target": 105.0,
+      "zone_height": 20.0,
+      "small": true,
+      "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -39.1,
-      "formed": "2025-04-30",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "distance_pct": -2.43,
+      "formed": "2026-05-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SSML",
@@ -1556,10 +1717,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -10.07,
+      "distance_pct": -10.14,
       "formed": "2026-04-10",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SSML",
@@ -1575,10 +1737,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -34.35,
+      "distance_pct": -35.94,
       "formed": "2025-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MERIT",
@@ -1594,10 +1757,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -0.7,
+      "distance_pct": -0.35,
       "formed": "2023-04-14",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ADAMS",
@@ -1613,10 +1777,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -23.5,
+      "distance_pct": -24.0,
       "formed": "2026-10-02",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ADAMS",
@@ -1632,10 +1797,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -15.83,
+      "distance_pct": -0.89,
       "formed": "2026-09-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BFMOD",
@@ -1651,10 +1817,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -14.5,
+      "distance_pct": -13.0,
       "formed": "2026-10-23",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BFMOD",
@@ -1670,10 +1837,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -14.5,
+      "distance_pct": -10.99,
       "formed": "2026-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MEBL",
@@ -1689,10 +1857,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -8.66,
+      "distance_pct": -8.95,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MEBL",
@@ -1708,10 +1877,11 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -47.72,
+      "distance_pct": -48.69,
       "formed": "2025-02-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TRSM",
@@ -1727,10 +1897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -21.68,
+      "distance_pct": -21.62,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TRSM",
@@ -1746,10 +1917,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -67.1,
+      "distance_pct": -69.84,
       "formed": "2025-02-28",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MTL",
@@ -1765,10 +1937,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.45,
+      "distance_pct": -0.41,
       "formed": "2026-07-24",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "QTECH",
@@ -1784,10 +1957,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -6.48,
+      "distance_pct": -6.65,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AVN",
@@ -1803,10 +1977,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.43,
+      "distance_pct": -15.43,
       "formed": "2020-03-27",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "POML",
@@ -1822,29 +1997,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.9,
+      "distance_pct": -21.39,
       "formed": "2026-10-16",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "POML",
-      "tf": "M",
-      "entry": 193.91,
-      "stop": 143.61,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 193.91,
-      "dz_distal": 143.61,
-      "sz_target": null,
-      "zone_height": 50.3,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -9.39,
-      "formed": "2026-07-31",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HTL",
@@ -1860,10 +2017,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -17.21,
+      "distance_pct": -23.97,
       "formed": "2023-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "POWER",
@@ -1879,29 +2037,31 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -6.02,
+      "distance_pct": -2.12,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "POWER",
       "tf": "M",
       "entry": 18.5,
       "stop": 14.71,
-      "target": 21.0,
-      "rr": 0.66,
+      "target": null,
+      "rr": null,
       "dz_proximal": 18.5,
       "dz_distal": 14.71,
-      "sz_target": 21.0,
+      "sz_target": null,
       "zone_height": 3.79,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.19,
+      "distance_pct": -15.02,
       "formed": "2026-03-31",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IPAK",
@@ -1917,10 +2077,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -1.42,
+      "distance_pct": -1.86,
       "formed": "2026-11-06",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IPAK",
@@ -1936,29 +2097,31 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -12.18,
+      "distance_pct": -14.8,
       "formed": "2025-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ASHT",
       "tf": "W",
-      "entry": 39.0,
-      "stop": 34.6,
+      "entry": 40.99,
+      "stop": 35.5,
       "target": null,
       "rr": null,
-      "dz_proximal": 39.0,
-      "dz_distal": 34.6,
+      "dz_proximal": 40.99,
+      "dz_distal": 35.5,
       "sz_target": null,
-      "zone_height": 4.4,
+      "zone_height": 5.49,
       "small": true,
-      "base_candles": 1,
+      "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -0.76,
-      "formed": "2026-11-20",
+      "distance_pct": -5.55,
+      "formed": "2026-11-06",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ASHT",
@@ -1974,10 +2137,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -55.88,
+      "distance_pct": -60.3,
       "formed": "2024-11-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MUGHAL",
@@ -1993,10 +2157,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -2.03,
+      "distance_pct": -4.54,
       "formed": "2023-04-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MIRKS",
@@ -2012,10 +2177,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.56,
+      "distance_pct": -7.68,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MIRKS",
@@ -2031,29 +2197,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.56,
+      "distance_pct": -15.53,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ACPL",
       "tf": "W",
       "entry": 239.0,
       "stop": 215.0,
-      "target": 261.1,
-      "rr": 0.92,
+      "target": 251.1,
+      "rr": 0.5,
       "dz_proximal": 239.0,
       "dz_distal": 215.0,
-      "sz_target": 261.1,
+      "sz_target": 251.1,
       "zone_height": 24.0,
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -5.15,
+      "distance_pct": -4.74,
       "formed": "2026-07-24",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ACPL",
@@ -2069,10 +2237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.8,
+      "distance_pct": -8.54,
       "formed": "2026-08-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ICL",
@@ -2088,10 +2257,31 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -3.01,
+      "distance_pct": -1.74,
       "formed": "2026-04-03",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "ICL",
+      "tf": "M",
+      "entry": 132.0,
+      "stop": 117.0,
+      "target": 154.2,
+      "rr": 1.48,
+      "dz_proximal": 132.0,
+      "dz_distal": 117.0,
+      "sz_target": 154.2,
+      "zone_height": 15.0,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -7.8,
+      "formed": "2026-10-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KTML",
@@ -2107,10 +2297,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.48,
+      "distance_pct": -4.61,
       "formed": "2026-10-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HCAR",
@@ -2126,10 +2317,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.71,
+      "distance_pct": -8.87,
       "formed": "2026-04-03",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "M",
+      "entry": 259.0,
+      "stop": 202.01,
+      "target": 290.0,
+      "rr": 0.54,
+      "dz_proximal": 259.0,
+      "dz_distal": 202.01,
+      "sz_target": 290.0,
+      "zone_height": 56.99,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -0.48,
+      "formed": "2026-05-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FTMM",
@@ -2145,10 +2357,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -7.29,
+      "distance_pct": -23.52,
       "formed": "2026-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BNWM",
@@ -2164,10 +2377,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.57,
+      "distance_pct": -1.26,
       "formed": "2026-03-13",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KSBP",
@@ -2183,29 +2397,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -5.68,
+      "distance_pct": -4.89,
       "formed": "2026-10-09",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TCORP",
       "tf": "M",
       "entry": 16.8,
       "stop": 11.54,
-      "target": 20.51,
-      "rr": 0.71,
+      "target": 22.0,
+      "rr": 0.99,
       "dz_proximal": 16.8,
       "dz_distal": 11.54,
-      "sz_target": 20.51,
+      "sz_target": 22.0,
       "zone_height": 5.26,
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -15.49,
+      "distance_pct": -18.64,
       "formed": "2025-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KOHTM",
@@ -2221,29 +2437,31 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -39.0,
+      "distance_pct": -39.33,
       "formed": "2026-04-17",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GATI",
       "tf": "W",
       "entry": 79.98,
       "stop": 68.2,
-      "target": 84.3,
-      "rr": 0.37,
+      "target": 88.0,
+      "rr": 0.68,
       "dz_proximal": 79.98,
       "dz_distal": 68.2,
-      "sz_target": 84.3,
+      "sz_target": 88.0,
       "zone_height": 11.78,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.79,
+      "distance_pct": -5.95,
       "formed": "2026-03-06",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HRPL",
@@ -2259,10 +2477,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -2.82,
+      "distance_pct": -3.95,
       "formed": "2026-11-27",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ICCI",
@@ -2278,10 +2497,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -53.86,
+      "distance_pct": -54.09,
       "formed": "2025-05-02",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ICCI",
@@ -2297,10 +2517,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -38.47,
+      "distance_pct": -27.22,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISL",
@@ -2316,10 +2537,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.8,
+      "distance_pct": -7.11,
       "formed": "2025-05-09",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "KOHE",
+      "tf": "M",
+      "entry": 15.0,
+      "stop": 12.42,
+      "target": 16.04,
+      "rr": 0.4,
+      "dz_proximal": 15.0,
+      "dz_distal": 12.42,
+      "sz_target": 16.04,
+      "zone_height": 2.58,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -0.33,
+      "formed": "2026-03-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LEUL",
@@ -2335,10 +2577,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -71.54,
+      "distance_pct": -71.13,
       "formed": "2026-10-16",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "LEUL",
@@ -2354,10 +2597,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -82.33,
+      "distance_pct": -78.01,
       "formed": "2025-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PICT",
@@ -2373,10 +2617,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -8.09,
+      "distance_pct": -7.33,
       "formed": "2026-06-26",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FLYNG",
@@ -2392,10 +2637,11 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -30.11,
+      "distance_pct": -29.32,
       "formed": "2025-05-02",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FLYNG",
@@ -2414,7 +2660,8 @@
       "distance_pct": -9.24,
       "formed": "2026-10-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GHNI",
@@ -2430,10 +2677,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -92.3,
+      "distance_pct": -93.1,
       "formed": "2023-06-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LOADS",
@@ -2449,10 +2697,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -8.46,
+      "distance_pct": -8.86,
       "formed": "2024-06-21",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIM",
@@ -2468,10 +2717,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -11.59,
+      "distance_pct": -13.12,
       "formed": "2026-12-11",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIM",
@@ -2487,10 +2737,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -75.11,
+      "distance_pct": -77.18,
       "formed": "2026-03-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "OML",
@@ -2506,10 +2757,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -22.33,
+      "distance_pct": -22.12,
       "formed": "2026-10-23",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OML",
@@ -2525,10 +2777,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -64.37,
+      "distance_pct": -65.39,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IMAGE",
@@ -2544,10 +2797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.71,
+      "distance_pct": -1.22,
       "formed": "2025-02-21",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AGTL",
@@ -2563,10 +2817,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -9.99,
+      "distance_pct": -10.32,
       "formed": "2026-09-11",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TGL",
@@ -2582,10 +2837,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.33,
+      "distance_pct": -8.45,
       "formed": "2026-05-22",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TGL",
@@ -2601,10 +2857,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.75,
+      "distance_pct": -36.23,
       "formed": "2024-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGP",
@@ -2620,10 +2877,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -33.43,
+      "distance_pct": -34.18,
       "formed": "2024-08-16",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OLPM",
@@ -2639,10 +2897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.25,
+      "distance_pct": -7.16,
       "formed": "2026-10-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OLPM",
@@ -2658,10 +2917,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -50.78,
+      "distance_pct": -50.59,
       "formed": "2024-02-29",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JSML",
@@ -2677,10 +2937,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.13,
+      "distance_pct": -3.34,
       "formed": "2026-09-18",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "JSML",
@@ -2696,10 +2957,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -78.6,
+      "distance_pct": -79.58,
       "formed": "2019-09-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IDEAL",
@@ -2715,29 +2977,31 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -20.13,
+      "distance_pct": -20.53,
       "formed": "2026-12-04",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IDEAL",
       "tf": "M",
-      "entry": 62.5,
-      "stop": 45.67,
+      "entry": 21.4,
+      "stop": 15.75,
       "target": null,
       "rr": null,
-      "dz_proximal": 62.5,
-      "dz_distal": 45.67,
+      "dz_proximal": 21.4,
+      "dz_distal": 15.75,
       "sz_target": null,
-      "zone_height": 16.83,
+      "zone_height": 5.65,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -21.38,
-      "formed": "2026-11-30",
+      "distance_pct": -62.01,
+      "formed": "2026-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAFI",
@@ -2753,10 +3017,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -0.78,
+      "distance_pct": -1.89,
       "formed": "2026-10-23",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CSAP",
@@ -2772,10 +3037,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -25.34,
+      "distance_pct": -30.01,
       "formed": "2024-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GHGL",
@@ -2791,10 +3057,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -9.01,
+      "distance_pct": -9.38,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GHGL",
@@ -2810,10 +3077,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -9.39,
+      "distance_pct": -15.03,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ANL",
@@ -2829,10 +3097,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.49,
+      "distance_pct": -0.44,
       "formed": "2026-03-13",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ANL",
@@ -2848,67 +3117,91 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.97,
+      "distance_pct": -0.87,
       "formed": "2025-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "GWLC",
+      "tf": "M",
+      "entry": 46.66,
+      "stop": 32.0,
+      "target": 59.7,
+      "rr": 0.89,
+      "dz_proximal": 46.66,
+      "dz_distal": 32.0,
+      "sz_target": 59.7,
+      "zone_height": 14.66,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -0.15,
+      "formed": "2025-05-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IBLHL",
       "tf": "W",
       "entry": 31.0,
       "stop": 25.8,
-      "target": 51.25,
-      "rr": 3.89,
+      "target": 40.4,
+      "rr": 1.81,
       "dz_proximal": 31.0,
       "dz_distal": 25.8,
-      "sz_target": 51.25,
+      "sz_target": 40.4,
       "zone_height": 5.2,
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -23.44,
+      "distance_pct": -22.6,
       "formed": "2024-11-01",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UBDL",
       "tf": "W",
-      "entry": 25.69,
-      "stop": 21.5,
-      "target": 28.94,
-      "rr": 0.78,
-      "dz_proximal": 25.69,
-      "dz_distal": 21.5,
-      "sz_target": 28.94,
-      "zone_height": 4.19,
-      "small": true,
+      "entry": 25.15,
+      "stop": 19.2,
+      "target": 26.4,
+      "rr": 0.21,
+      "dz_proximal": 25.15,
+      "dz_distal": 19.2,
+      "sz_target": 26.4,
+      "zone_height": 5.95,
+      "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.87,
-      "formed": "2026-05-01",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "distance_pct": -0.51,
+      "formed": "2025-05-09",
+      "note": "zone not small: manual review",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BERG",
       "tf": "M",
-      "entry": 89.98,
-      "stop": 69.51,
+      "entry": 102.0,
+      "stop": 80.65,
       "target": null,
       "rr": null,
-      "dz_proximal": 89.98,
-      "dz_distal": 69.51,
+      "dz_proximal": 102.0,
+      "dz_distal": 80.65,
       "sz_target": null,
-      "zone_height": 20.47,
+      "zone_height": 21.35,
       "small": true,
-      "base_candles": 2,
+      "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -8.26,
-      "formed": "2024-05-31",
+      "distance_pct": -1.69,
+      "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GAL",
@@ -2924,10 +3217,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -8.62,
+      "distance_pct": -8.76,
       "formed": "2026-05-29",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CHCC",
@@ -2943,10 +3237,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -5.23,
+      "distance_pct": -6.57,
       "formed": "2025-05-09",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GLAXO",
@@ -2962,10 +3257,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -75.09,
+      "distance_pct": -75.01,
       "formed": "2023-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ASTM",
@@ -2981,10 +3277,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -67.88,
+      "distance_pct": -69.92,
       "formed": "2024-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NETSOL",
@@ -3000,10 +3297,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.69,
+      "distance_pct": -3.7,
       "formed": "2026-04-03",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NETSOL",
@@ -3019,10 +3317,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.13,
+      "distance_pct": -4.94,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SRR",
@@ -3038,10 +3337,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.67,
+      "distance_pct": -6.09,
       "formed": "2026-05-22",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PQGTL",
@@ -3057,10 +3357,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": 0.0,
+      "distance_pct": -0.92,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIOC",
@@ -3076,29 +3377,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -8.4,
+      "distance_pct": -8.01,
       "formed": "2025-10-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIOC",
       "tf": "M",
-      "entry": 54.8,
-      "stop": 43.6,
+      "entry": 264.99,
+      "stop": 200.01,
       "target": null,
       "rr": null,
-      "dz_proximal": 54.8,
-      "dz_distal": 43.6,
+      "dz_proximal": 264.99,
+      "dz_distal": 200.01,
       "sz_target": null,
-      "zone_height": 11.2,
+      "zone_height": 64.98,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -79.08,
-      "formed": "2023-01-31",
+      "distance_pct": -6.03,
+      "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ARCTM",
@@ -3114,48 +3417,51 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -30.28,
+      "distance_pct": -32.35,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "ARCTM",
+      "tf": "M",
+      "entry": 34.52,
+      "stop": 24.15,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 34.52,
+      "dz_distal": 24.15,
+      "sz_target": null,
+      "zone_height": 10.37,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -52.47,
+      "formed": "2026-04-30",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JATM",
       "tf": "M",
       "entry": 30.09,
       "stop": 14.61,
-      "target": 65.71,
-      "rr": 2.3,
+      "target": null,
+      "rr": null,
       "dz_proximal": 30.09,
       "dz_distal": 14.61,
-      "sz_target": 65.71,
+      "sz_target": null,
       "zone_height": 15.48,
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -46.28,
+      "distance_pct": -56.35,
       "formed": "2026-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "ABOT",
-      "tf": "M",
-      "entry": 1034.0,
-      "stop": 790.0,
-      "target": 1155.01,
-      "rr": 0.5,
-      "dz_proximal": 1034.0,
-      "dz_distal": 790.0,
-      "sz_target": 1155.01,
-      "zone_height": 244.0,
-      "small": true,
-      "base_candles": 2,
-      "wick_to_wick": true,
-      "distance_pct": -2.18,
-      "formed": "2025-06-30",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MSCL",
@@ -3174,26 +3480,28 @@
       "distance_pct": -21.05,
       "formed": "2025-10-17",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MSCL",
       "tf": "M",
       "entry": 13.65,
       "stop": 7.3,
-      "target": 20.31,
-      "rr": 1.05,
+      "target": 27.5,
+      "rr": 2.18,
       "dz_proximal": 13.65,
       "dz_distal": 7.3,
-      "sz_target": 20.31,
+      "sz_target": 27.5,
       "zone_height": 6.35,
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -31.75,
+      "distance_pct": -39.36,
       "formed": "2020-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HINOON",
@@ -3209,10 +3517,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.57,
+      "distance_pct": -1.51,
       "formed": "2026-09-18",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "HINOON",
+      "tf": "M",
+      "entry": 980.0,
+      "stop": 910.0,
+      "target": 1119.0,
+      "rr": 1.99,
+      "dz_proximal": 980.0,
+      "dz_distal": 910.0,
+      "sz_target": 1119.0,
+      "zone_height": 70.0,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -0.23,
+      "formed": "2026-10-31",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FECTC",
@@ -3228,10 +3557,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.41,
+      "distance_pct": -1.82,
       "formed": "2026-04-03",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FECTC",
@@ -3247,10 +3577,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.55,
+      "distance_pct": -15.7,
       "formed": "2025-05-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BUXL",
@@ -3266,10 +3597,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -38.9,
+      "distance_pct": -39.07,
       "formed": "2026-03-13",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BUXL",
@@ -3285,10 +3617,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -37.47,
+      "distance_pct": -43.68,
       "formed": "2026-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ZTL",
@@ -3304,29 +3637,31 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -19.41,
+      "distance_pct": -17.05,
       "formed": "2024-07-12",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZTL",
       "tf": "M",
       "entry": 13.5,
       "stop": 10.26,
-      "target": 16.3,
-      "rr": 0.86,
+      "target": null,
+      "rr": null,
       "dz_proximal": 13.5,
       "dz_distal": 10.26,
-      "sz_target": 16.3,
+      "sz_target": null,
       "zone_height": 3.24,
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -12.96,
+      "distance_pct": -26.55,
       "formed": "2024-07-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FIBLM",
@@ -3342,29 +3677,31 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -7.92,
+      "distance_pct": -12.76,
       "formed": "2026-06-26",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FIBLM",
       "tf": "M",
-      "entry": 4.07,
-      "stop": 2.53,
+      "entry": 14.74,
+      "stop": 9.12,
       "target": null,
       "rr": null,
-      "dz_proximal": 4.07,
-      "dz_distal": 2.53,
+      "dz_proximal": 14.74,
+      "dz_distal": 9.12,
       "sz_target": null,
-      "zone_height": 1.54,
-      "small": false,
-      "base_candles": 3,
+      "zone_height": 5.62,
+      "small": true,
+      "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -71.74,
-      "formed": "2025-02-28",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "distance_pct": -15.19,
+      "formed": "2026-04-30",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SINDM",
@@ -3380,10 +3717,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -52.0,
+      "distance_pct": -54.26,
       "formed": "2026-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "COLG",
@@ -3399,10 +3737,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -6.4,
+      "distance_pct": -7.11,
       "formed": "2026-05-15",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "COLG",
@@ -3418,10 +3757,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -6.4,
+      "distance_pct": -1.96,
       "formed": "2026-05-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LPGL",
@@ -3437,10 +3777,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -7.17,
+      "distance_pct": -13.93,
       "formed": "2026-05-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GADT",
@@ -3456,10 +3797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.08,
+      "distance_pct": -1.94,
       "formed": "2026-07-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GADT",
@@ -3475,10 +3817,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.95,
+      "distance_pct": -5.59,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FECM",
@@ -3494,10 +3837,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.56,
+      "distance_pct": -3.75,
       "formed": "2026-03-13",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "FECM",
+      "tf": "M",
+      "entry": 20.0,
+      "stop": 14.6,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 20.0,
+      "dz_distal": 14.6,
+      "sz_target": null,
+      "zone_height": 5.4,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -0.3,
+      "formed": "2026-05-31",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PTL",
@@ -3513,29 +3877,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.62,
+      "distance_pct": -0.48,
       "formed": "2026-11-13",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
-    },
-    {
-      "symbol": "PTL",
-      "tf": "M",
-      "entry": 47.87,
-      "stop": 37.96,
-      "target": 50.21,
-      "rr": 0.24,
-      "dz_proximal": 47.87,
-      "dz_distal": 37.96,
-      "sz_target": 50.21,
-      "zone_height": 9.91,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -0.27,
-      "formed": "2025-06-30",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GOC",
@@ -3551,10 +3897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.49,
+      "distance_pct": -9.01,
       "formed": "2026-10-02",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GOC",
@@ -3570,10 +3917,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -35.27,
+      "distance_pct": -30.86,
       "formed": "2026-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DAAG",
@@ -3589,29 +3937,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -55.14,
+      "distance_pct": -56.79,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "APL",
       "tf": "W",
       "entry": 467.0,
       "stop": 377.11,
-      "target": 570.0,
-      "rr": 1.15,
+      "target": 595.0,
+      "rr": 1.42,
       "dz_proximal": 467.0,
       "dz_distal": 377.11,
-      "sz_target": 570.0,
+      "sz_target": 595.0,
       "zone_height": 89.89,
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -18.07,
+      "distance_pct": -18.08,
       "formed": "2025-05-23",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "APL",
@@ -3627,10 +3977,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.98,
+      "distance_pct": -12.88,
       "formed": "2025-06-30",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TOWL",
@@ -3646,29 +3997,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -2.42,
+      "distance_pct": -1.99,
       "formed": "2026-05-29",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TOWL",
       "tf": "M",
-      "entry": 109.59,
-      "stop": 80.52,
+      "entry": 129.99,
+      "stop": 95.1,
       "target": 151.0,
-      "rr": 1.42,
-      "dz_proximal": 109.59,
-      "dz_distal": 80.52,
+      "rr": 0.6,
+      "dz_proximal": 129.99,
+      "dz_distal": 95.1,
       "sz_target": 151.0,
-      "zone_height": 29.07,
+      "zone_height": 34.89,
       "small": false,
-      "base_candles": 3,
+      "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -11.62,
-      "formed": "2022-09-30",
+      "distance_pct": -2.52,
+      "formed": "2025-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JDMT",
@@ -3684,10 +4037,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -2.54,
+      "distance_pct": -5.37,
       "formed": "2026-11-13",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "JDMT",
@@ -3703,10 +4057,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.37,
+      "distance_pct": -28.8,
       "formed": "2026-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PPP",
@@ -3722,29 +4077,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -14.5,
+      "distance_pct": -15.13,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PPP",
       "tf": "M",
       "entry": 117.99,
       "stop": 91.0,
-      "target": 153.0,
-      "rr": 1.3,
+      "target": 128.01,
+      "rr": 0.37,
       "dz_proximal": 117.99,
       "dz_distal": 91.0,
-      "sz_target": 153.0,
+      "sz_target": 128.01,
       "zone_height": 26.99,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -14.5,
+      "distance_pct": -5.61,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "RUPL",
@@ -3760,10 +4117,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.48,
+      "distance_pct": -19.11,
       "formed": "2025-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SARC",
@@ -3779,10 +4137,11 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -50.48,
+      "distance_pct": -49.64,
       "formed": "2024-12-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SARC",
@@ -3798,29 +4157,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -56.51,
+      "distance_pct": -56.56,
       "formed": "2021-11-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ELCM",
       "tf": "W",
-      "entry": 220.63,
-      "stop": 190.0,
+      "entry": 240.0,
+      "stop": 210.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 220.63,
-      "dz_distal": 190.0,
+      "dz_proximal": 240.0,
+      "dz_distal": 210.0,
       "sz_target": null,
-      "zone_height": 30.63,
+      "zone_height": 30.0,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.07,
-      "formed": "2026-09-04",
+      "distance_pct": -9.39,
+      "formed": "2026-10-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ELCM",
@@ -3836,10 +4197,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -84.93,
+      "distance_pct": -84.79,
       "formed": "2021-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "STCL",
@@ -3858,7 +4220,8 @@
       "distance_pct": -1.74,
       "formed": "2023-09-15",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DADX",
@@ -3874,10 +4237,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -53.57,
+      "distance_pct": -55.22,
       "formed": "2026-03-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KPUS",
@@ -3893,10 +4257,31 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -84.79,
+      "distance_pct": -84.91,
       "formed": "2025-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SZTM",
+      "tf": "W",
+      "entry": 93.0,
+      "stop": 76.05,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 93.0,
+      "dz_distal": 76.05,
+      "sz_target": null,
+      "zone_height": 16.95,
+      "small": true,
+      "base_candles": 2,
+      "wick_to_wick": true,
+      "distance_pct": -34.33,
+      "formed": "2026-09-25",
+      "note": "no opposing SZ above: manual",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SZTM",
@@ -3912,10 +4297,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -75.71,
+      "distance_pct": -75.43,
       "formed": "2024-12-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FRCL",
@@ -3931,10 +4317,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -30.2,
+      "distance_pct": -32.63,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FRCL",
@@ -3950,10 +4337,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -20.56,
+      "distance_pct": -10.57,
       "formed": "2026-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CFL",
@@ -3969,10 +4357,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -26.84,
+      "distance_pct": -26.92,
       "formed": "2026-10-09",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CFL",
@@ -3988,10 +4377,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -48.81,
+      "distance_pct": -47.0,
       "formed": "2025-01-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHCM",
@@ -4007,10 +4397,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -11.64,
+      "distance_pct": -14.04,
       "formed": "2026-07-10",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHCM",
@@ -4026,29 +4417,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -9.05,
+      "distance_pct": -16.98,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
-    },
-    {
-      "symbol": "UDPL",
-      "tf": "W",
-      "entry": 83.95,
-      "stop": 75.05,
-      "target": 89.5,
-      "rr": 0.62,
-      "dz_proximal": 83.95,
-      "dz_distal": 75.05,
-      "sz_target": 89.5,
-      "zone_height": 8.9,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -5.82,
-      "formed": "2025-09-05",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UDPL",
@@ -4064,10 +4437,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -50.55,
+      "distance_pct": -52.72,
       "formed": "2024-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CRTM",
@@ -4083,10 +4457,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -65.18,
+      "distance_pct": -65.2,
       "formed": "2026-02-27",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CRTM",
@@ -4102,48 +4477,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -59.63,
+      "distance_pct": -60.25,
       "formed": "2026-02-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PKGS",
       "tf": "W",
       "entry": 550.0,
       "stop": 435.0,
-      "target": 625.11,
-      "rr": 0.65,
+      "target": 752.05,
+      "rr": 1.76,
       "dz_proximal": 550.0,
       "dz_distal": 435.0,
-      "sz_target": 625.11,
+      "sz_target": 752.05,
       "zone_height": 115.0,
       "small": false,
       "base_candles": 6,
       "wick_to_wick": true,
-      "distance_pct": -10.57,
+      "distance_pct": -12.01,
       "formed": "2025-06-06",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "ZIL",
-      "tf": "M",
-      "entry": 249.99,
-      "stop": 197.18,
-      "target": 352.04,
-      "rr": 1.93,
-      "dz_proximal": 249.99,
-      "dz_distal": 197.18,
-      "sz_target": 352.04,
-      "zone_height": 52.81,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -20.0,
-      "formed": "2024-10-31",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FHAM",
@@ -4159,10 +4517,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -71.35,
+      "distance_pct": -71.9,
       "formed": "2024-01-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKD",
@@ -4178,10 +4537,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -8.26,
+      "distance_pct": -6.28,
       "formed": "2025-03-07",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AGIL",
@@ -4197,29 +4557,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -13.7,
+      "distance_pct": -12.43,
       "formed": "2025-02-07",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SURC",
       "tf": "W",
       "entry": 113.99,
       "stop": 88.0,
-      "target": 139.0,
-      "rr": 0.96,
+      "target": 130.1,
+      "rr": 0.62,
       "dz_proximal": 113.99,
       "dz_distal": 88.0,
-      "sz_target": 139.0,
+      "sz_target": 130.1,
       "zone_height": 25.99,
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -13.94,
+      "distance_pct": -10.62,
       "formed": "2026-03-06",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SURC",
@@ -4235,29 +4597,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -7.97,
+      "distance_pct": -7.65,
       "formed": "2026-03-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "REDCO",
       "tf": "W",
       "entry": 28.47,
       "stop": 22.01,
-      "target": 31.0,
-      "rr": 0.39,
+      "target": 30.0,
+      "rr": 0.24,
       "dz_proximal": 28.47,
       "dz_distal": 22.01,
-      "sz_target": 31.0,
+      "sz_target": 30.0,
       "zone_height": 6.46,
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -7.56,
+      "distance_pct": -5.1,
       "formed": "2026-03-27",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "REDCO",
@@ -4273,10 +4637,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -76.66,
+      "distance_pct": -77.99,
       "formed": "2023-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ECOP",
@@ -4292,10 +4657,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -24.86,
+      "distance_pct": -24.9,
       "formed": "2025-04-04",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BWHL",
@@ -4311,10 +4677,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.37,
+      "distance_pct": -0.07,
       "formed": "2026-10-02",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BWHL",
@@ -4330,10 +4697,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -28.34,
+      "distance_pct": -28.18,
       "formed": "2025-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKOXY",
@@ -4352,7 +4720,8 @@
       "distance_pct": -15.34,
       "formed": "2026-07-24",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PAKOXY",
@@ -4368,10 +4737,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -19.89,
+      "distance_pct": -19.43,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FZCM",
@@ -4387,10 +4757,11 @@
       "small": false,
       "base_candles": 6,
       "wick_to_wick": true,
-      "distance_pct": -4.03,
+      "distance_pct": -3.39,
       "formed": "2026-08-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FZCM",
@@ -4406,10 +4777,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -10.77,
+      "distance_pct": -22.0,
       "formed": "2026-09-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DINT",
@@ -4425,10 +4797,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -4.42,
+      "distance_pct": -4.31,
       "formed": "2026-06-05",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DINT",
@@ -4444,10 +4817,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -3.23,
+      "distance_pct": -3.72,
       "formed": "2025-02-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHFA",
@@ -4466,7 +4840,8 @@
       "distance_pct": -1.61,
       "formed": "2025-05-09",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHFA",
@@ -4482,10 +4857,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -70.15,
+      "distance_pct": -71.33,
       "formed": "2023-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SANSM",
@@ -4501,10 +4877,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -2.31,
+      "distance_pct": -5.96,
       "formed": "2026-10-23",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SANSM",
@@ -4520,10 +4897,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -56.15,
+      "distance_pct": -61.24,
       "formed": "2025-07-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FEROZ",
@@ -4539,10 +4917,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -0.84,
+      "distance_pct": -0.11,
       "formed": "2026-09-18",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SITC",
@@ -4558,10 +4937,11 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -1.26,
+      "distance_pct": -1.23,
       "formed": "2025-06-20",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SITC",
@@ -4577,10 +4957,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -24.97,
+      "distance_pct": -29.59,
       "formed": "2025-02-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PSYL",
@@ -4596,10 +4977,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -50.38,
+      "distance_pct": -52.99,
       "formed": "2026-09-04",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PSYL",
@@ -4615,10 +4997,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -77.01,
+      "distance_pct": -76.15,
       "formed": "2025-10-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HAEL",
@@ -4634,10 +5017,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -15.35,
+      "distance_pct": -23.43,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ANTM",
@@ -4653,10 +5037,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -37.68,
+      "distance_pct": -36.54,
       "formed": "2026-05-29",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ANTM",
@@ -4672,10 +5057,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -34.61,
+      "distance_pct": -33.55,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "OTSU",
@@ -4691,29 +5077,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.64,
+      "distance_pct": -20.26,
       "formed": "2026-04-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SNAI",
       "tf": "W",
       "entry": 29.74,
       "stop": 26.13,
-      "target": 36.06,
-      "rr": 1.75,
+      "target": 35.26,
+      "rr": 1.53,
       "dz_proximal": 29.74,
       "dz_distal": 26.13,
-      "sz_target": 36.06,
+      "sz_target": 35.26,
       "zone_height": 3.61,
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -15.7,
+      "distance_pct": -14.76,
       "formed": "2025-11-21",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBFL",
@@ -4729,10 +5117,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -5.2,
+      "distance_pct": -3.86,
       "formed": "2026-04-10",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBFL",
@@ -4748,10 +5137,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -5.2,
+      "distance_pct": -4.52,
       "formed": "2026-03-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ALNRS",
@@ -4767,10 +5157,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -1.55,
+      "distance_pct": -1.43,
       "formed": "2026-09-25",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ALNRS",
@@ -4786,10 +5177,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -18.9,
+      "distance_pct": -20.54,
       "formed": "2025-08-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BAFS",
@@ -4805,10 +5197,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -42.86,
+      "distance_pct": -44.28,
       "formed": "2026-10-30",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BAFS",
@@ -4824,10 +5217,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -91.31,
+      "distance_pct": -91.63,
       "formed": "2025-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISIL",
@@ -4843,10 +5237,11 @@
       "small": true,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -1.05,
+      "distance_pct": -0.32,
       "formed": "2024-11-15",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FIMM",
@@ -4865,45 +5260,28 @@
       "distance_pct": -5.26,
       "formed": "2024-09-06",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "FIMM",
-      "tf": "M",
-      "entry": 84.0,
-      "stop": 75.43,
-      "target": 220.11,
-      "rr": 15.88,
-      "dz_proximal": 84.0,
-      "dz_distal": 75.43,
-      "sz_target": 220.11,
-      "zone_height": 8.57,
-      "small": false,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -55.79,
-      "formed": "2019-12-31",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FRSM",
       "tf": "W",
-      "entry": 41.9,
-      "stop": 39.45,
+      "entry": 40.88,
+      "stop": 38.1,
       "target": 43.6,
-      "rr": 0.69,
-      "dz_proximal": 41.9,
-      "dz_distal": 39.45,
+      "rr": 0.98,
+      "dz_proximal": 40.88,
+      "dz_distal": 38.1,
       "sz_target": 43.6,
-      "zone_height": 2.45,
+      "zone_height": 2.78,
       "small": true,
-      "base_candles": 1,
+      "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -2.42,
-      "formed": "2025-07-04",
+      "distance_pct": -0.44,
+      "formed": "2025-06-20",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KCL",
@@ -4919,10 +5297,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -13.76,
+      "distance_pct": -16.81,
       "formed": "2026-10-23",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KCL",
@@ -4938,29 +5317,31 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -10.82,
+      "distance_pct": -27.14,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AABS",
       "tf": "W",
-      "entry": 748.0,
-      "stop": 650.0,
+      "entry": 720.0,
+      "stop": 634.88,
       "target": 820.15,
-      "rr": 0.74,
-      "dz_proximal": 748.0,
-      "dz_distal": 650.0,
+      "rr": 1.18,
+      "dz_proximal": 720.0,
+      "dz_distal": 634.88,
       "sz_target": 820.15,
-      "zone_height": 98.0,
-      "small": false,
-      "base_candles": 3,
+      "zone_height": 85.12,
+      "small": true,
+      "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -0.76,
-      "formed": "2026-10-30",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "distance_pct": -3.27,
+      "formed": "2025-02-28",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AABS",
@@ -4976,10 +5357,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -9.53,
+      "distance_pct": -11.2,
       "formed": "2024-11-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SASML",
@@ -4998,45 +5380,8 @@
       "distance_pct": -1.08,
       "formed": "2026-04-17",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "SASML",
-      "tf": "M",
-      "entry": 13.46,
-      "stop": 10.03,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 13.46,
-      "dz_distal": 10.03,
-      "sz_target": null,
-      "zone_height": 3.43,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -95.16,
-      "formed": "2022-11-30",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
-    },
-    {
-      "symbol": "KHYT",
-      "tf": "M",
-      "entry": 1432.79,
-      "stop": 1131.01,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 1432.79,
-      "dz_distal": 1131.01,
-      "sz_target": null,
-      "zone_height": 301.78,
-      "small": true,
-      "base_candles": 1,
-      "wick_to_wick": true,
-      "distance_pct": -15.82,
-      "formed": "2026-03-31",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BHAT",
@@ -5052,10 +5397,11 @@
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -8.51,
+      "distance_pct": -8.91,
       "formed": "2026-10-02",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BHAT",
@@ -5071,10 +5417,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -3.07,
+      "distance_pct": -6.67,
       "formed": "2026-07-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NESTLE",
@@ -5090,10 +5437,11 @@
       "small": true,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -3.09,
+      "distance_pct": -4.1,
       "formed": "2024-11-22",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NESTLE",
@@ -5109,10 +5457,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -11.68,
+      "distance_pct": -10.59,
       "formed": "2022-12-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CCM",
@@ -5128,29 +5477,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -12.23,
+      "distance_pct": -10.66,
       "formed": "2026-09-18",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AHTM",
       "tf": "W",
       "entry": 86.49,
       "stop": 73.02,
-      "target": null,
-      "rr": null,
+      "target": 92.65,
+      "rr": 0.46,
       "dz_proximal": 86.49,
       "dz_distal": 73.02,
-      "sz_target": null,
+      "sz_target": 92.65,
       "zone_height": 13.47,
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -7.99,
+      "distance_pct": -2.89,
       "formed": "2026-05-22",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AHTM",
@@ -5166,29 +5517,31 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -32.01,
+      "distance_pct": -26.57,
       "formed": "2025-02-28",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NSRM",
       "tf": "W",
       "entry": 207.0,
       "stop": 182.31,
-      "target": null,
-      "rr": null,
+      "target": 222.01,
+      "rr": 0.61,
       "dz_proximal": 207.0,
       "dz_distal": 182.31,
-      "sz_target": null,
+      "sz_target": 222.01,
       "zone_height": 24.69,
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -11.16,
+      "distance_pct": -6.36,
       "formed": "2026-10-09",
-      "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NSRM",
@@ -5204,10 +5557,11 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -35.62,
+      "distance_pct": -36.58,
       "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UPFL",
@@ -5223,10 +5577,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -0.73,
+      "distance_pct": -0.4,
       "formed": "2026-04-03",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UPFL",
@@ -5242,29 +5597,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -23.94,
+      "distance_pct": -24.41,
       "formed": "2024-08-31",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "SIEM",
-      "tf": "W",
-      "entry": 1548.99,
-      "stop": 1350.0,
-      "target": 1592.0,
-      "rr": 0.22,
-      "dz_proximal": 1548.99,
-      "dz_distal": 1350.0,
-      "sz_target": 1592.0,
-      "zone_height": 198.99,
-      "small": false,
-      "base_candles": 3,
-      "wick_to_wick": true,
-      "distance_pct": -0.07,
-      "formed": "2025-05-09",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SIEM",
@@ -5280,29 +5617,31 @@
       "small": true,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -66.43,
+      "distance_pct": -66.64,
       "formed": "2024-08-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HPL",
       "tf": "W",
       "entry": 3520.88,
       "stop": 2900.0,
-      "target": 3945.01,
-      "rr": 0.68,
+      "target": 4000.0,
+      "rr": 0.77,
       "dz_proximal": 3520.88,
       "dz_distal": 2900.0,
-      "sz_target": 3945.01,
+      "sz_target": 4000.0,
       "zone_height": 620.88,
       "small": false,
       "base_candles": 5,
       "wick_to_wick": true,
-      "distance_pct": -10.75,
+      "distance_pct": -11.66,
       "formed": "2025-05-23",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RMPL",
@@ -5318,10 +5657,11 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -4.71,
+      "distance_pct": -4.19,
       "formed": "2024-07-19",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RMPL",
@@ -5337,29 +5677,11 @@
       "small": true,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -4.71,
+      "distance_pct": -5.84,
       "formed": "2024-08-31",
       "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
-    },
-    {
-      "symbol": "STJT",
-      "tf": "W",
-      "entry": 109.0,
-      "stop": 85.02,
-      "target": 145.0,
-      "rr": 1.5,
-      "dz_proximal": 109.0,
-      "dz_distal": 85.02,
-      "sz_target": 145.0,
-      "zone_height": 23.98,
-      "small": true,
-      "base_candles": 3,
-      "wick_to_wick": true,
-      "distance_pct": -0.91,
-      "formed": "2026-04-10",
-      "note": "RR<2: manual/deeper/confirmation",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "STJT",
@@ -5375,10 +5697,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -27.27,
+      "distance_pct": -31.66,
       "formed": "2025-04-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MSOT",
@@ -5394,10 +5717,11 @@
       "small": false,
       "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -51.22,
+      "distance_pct": -50.39,
       "formed": "2025-10-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MSOT",
@@ -5413,29 +5737,11 @@
       "small": false,
       "base_candles": 4,
       "wick_to_wick": true,
-      "distance_pct": -38.24,
+      "distance_pct": -40.38,
       "formed": "2026-01-31",
       "note": "zone not small: manual review",
-      "list": "L2"
-    },
-    {
-      "symbol": "BTL",
-      "tf": "W",
-      "entry": 323.0,
-      "stop": 275.01,
-      "target": 1144.0,
-      "rr": 17.11,
-      "dz_proximal": 323.0,
-      "dz_distal": 275.01,
-      "sz_target": 1144.0,
-      "zone_height": 47.99,
-      "small": false,
-      "base_candles": 4,
-      "wick_to_wick": true,
-      "distance_pct": -59.11,
-      "formed": "2026-01-16",
-      "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BTL",
@@ -5451,29 +5757,51 @@
       "small": false,
       "base_candles": 3,
       "wick_to_wick": true,
-      "distance_pct": -54.05,
+      "distance_pct": -54.45,
       "formed": "2020-05-31",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "REWM",
+      "tf": "W",
+      "entry": 149.0,
+      "stop": 136.02,
+      "target": 163.0,
+      "rr": 1.08,
+      "dz_proximal": 149.0,
+      "dz_distal": 136.02,
+      "sz_target": 163.0,
+      "zone_height": 12.98,
+      "small": true,
+      "base_candles": 1,
+      "wick_to_wick": true,
+      "distance_pct": -7.79,
+      "formed": "2026-01-02",
+      "note": "RR<2: manual/deeper/confirmation",
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "REWM",
       "tf": "M",
-      "entry": 120.0,
-      "stop": 105.02,
+      "entry": 185.99,
+      "stop": 143.02,
       "target": null,
       "rr": null,
-      "dz_proximal": 120.0,
-      "dz_distal": 105.02,
+      "dz_proximal": 185.99,
+      "dz_distal": 143.02,
       "sz_target": null,
-      "zone_height": 14.98,
+      "zone_height": 42.97,
       "small": true,
-      "base_candles": 1,
+      "base_candles": 2,
       "wick_to_wick": true,
-      "distance_pct": -29.4,
-      "formed": "2025-09-30",
+      "distance_pct": -1.01,
+      "formed": "2026-05-31",
       "note": "no opposing SZ above: manual",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TICL",
@@ -5489,10 +5817,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -27.19,
+      "distance_pct": -25.54,
       "formed": "2026-04-10",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TICL",
@@ -5508,10 +5837,11 @@
       "small": false,
       "base_candles": 1,
       "wick_to_wick": true,
-      "distance_pct": -69.18,
+      "distance_pct": -70.06,
       "formed": "2022-06-30",
       "note": "zone not small: manual review",
-      "list": "L2"
+      "list": "L2",
+      "candle_closed": "2026-11-30"
     }
   ]
 }

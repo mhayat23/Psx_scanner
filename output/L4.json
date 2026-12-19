@@ -1,20 +1,8 @@
 {
-  "generated_at": "2026-12-18T10:04:13.448764Z",
+  "generated_at": "2026-12-19T05:34:14.075307+00:00",
   "list": "L4",
-  "count": 292,
+  "count": 289,
   "rows": [
-    {
-      "symbol": "FPRM",
-      "tf": "M",
-      "entry": 16.97,
-      "stop": 9.31,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 16.97,
-      "dz_distal": 9.31,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
     {
       "symbol": "ITANZ",
       "tf": "W",
@@ -25,19 +13,8 @@
       "dz_proximal": 33.0,
       "dz_distal": 29.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "TPLP",
-      "tf": "M",
-      "entry": 11.18,
-      "stop": 6.26,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 11.18,
-      "dz_distal": 6.26,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SPEL",
@@ -49,19 +26,8 @@
       "dz_proximal": 44.49,
       "dz_distal": 40.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "SPEL",
-      "tf": "M",
-      "entry": 44.49,
-      "stop": 38.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 44.49,
-      "dz_distal": 38.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PIBTL",
@@ -73,31 +39,47 @@
       "dz_proximal": 12.57,
       "dz_distal": 11.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
-      "symbol": "TREET",
+      "symbol": "PIBTL",
       "tf": "M",
-      "entry": 25.38,
-      "stop": 20.03,
+      "entry": 14.45,
+      "stop": 12.68,
       "target": null,
       "rr": null,
-      "dz_proximal": 25.38,
-      "dz_distal": 20.03,
+      "dz_proximal": 14.45,
+      "dz_distal": 12.68,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
-      "symbol": "JVDC",
-      "tf": "M",
-      "entry": 147.0,
-      "stop": 131.7,
+      "symbol": "FCCL",
+      "tf": "W",
+      "entry": 59.7,
+      "stop": 56.8,
       "target": null,
       "rr": null,
-      "dz_proximal": 147.0,
-      "dz_distal": 131.7,
+      "dz_proximal": 59.7,
+      "dz_distal": 56.8,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "NCPL",
+      "tf": "M",
+      "entry": 56.02,
+      "stop": 47.55,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 56.02,
+      "dz_distal": 47.55,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAVESAPP",
@@ -109,7 +91,8 @@
       "dz_proximal": 7.18,
       "dz_distal": 6.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAVESAPP",
@@ -121,7 +104,8 @@
       "dz_proximal": 6.98,
       "dz_distal": 6.25,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TPLRF1",
@@ -133,7 +117,8 @@
       "dz_proximal": 8.49,
       "dz_distal": 7.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TPLRF1",
@@ -145,7 +130,8 @@
       "dz_proximal": 8.79,
       "dz_distal": 7.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HUBC",
@@ -157,7 +143,8 @@
       "dz_proximal": 209.95,
       "dz_distal": 186.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HUBC",
@@ -169,19 +156,8 @@
       "dz_proximal": 220.0,
       "dz_distal": 186.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "MLCF",
-      "tf": "M",
-      "entry": 100.8,
-      "stop": 71.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 100.8,
-      "dz_distal": 71.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PRL",
@@ -193,7 +169,8 @@
       "dz_proximal": 82.7,
       "dz_distal": 77.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OGDC",
@@ -205,7 +182,21 @@
       "dz_proximal": 284.89,
       "dz_distal": 250.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "OGDC",
+      "tf": "M",
+      "entry": 321.4,
+      "stop": 300.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 321.4,
+      "dz_distal": 300.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MACFL",
@@ -217,7 +208,8 @@
       "dz_proximal": 136.26,
       "dz_distal": 47.02,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BNL",
@@ -229,19 +221,34 @@
       "dz_proximal": 5.36,
       "dz_distal": 4.84,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FFL",
       "tf": "M",
-      "entry": 15.8,
-      "stop": 13.85,
+      "entry": 17.65,
+      "stop": 11.25,
       "target": null,
       "rr": null,
-      "dz_proximal": 15.8,
-      "dz_distal": 13.85,
+      "dz_proximal": 17.65,
+      "dz_distal": 11.25,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SSOM",
+      "tf": "M",
+      "entry": 448.0,
+      "stop": 400.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 448.0,
+      "dz_distal": 400.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GCIL",
@@ -253,7 +260,8 @@
       "dz_proximal": 33.44,
       "dz_distal": 30.09,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GCIL",
@@ -265,7 +273,8 @@
       "dz_proximal": 33.0,
       "dz_distal": 24.95,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EPCL",
@@ -277,19 +286,21 @@
       "dz_proximal": 32.93,
       "dz_distal": 30.75,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EPCL",
       "tf": "M",
-      "entry": 34.0,
-      "stop": 32.35,
+      "entry": 34.89,
+      "stop": 25.5,
       "target": null,
       "rr": null,
-      "dz_proximal": 34.0,
-      "dz_distal": 32.35,
+      "dz_proximal": 34.89,
+      "dz_distal": 25.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BLUEX",
@@ -301,7 +312,21 @@
       "dz_proximal": 5.95,
       "dz_distal": 5.04,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "PAEL",
+      "tf": "M",
+      "entry": 45.0,
+      "stop": 32.01,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 45.0,
+      "dz_distal": 32.01,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BPL",
@@ -313,7 +338,8 @@
       "dz_proximal": 115.0,
       "dz_distal": 90.24,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FFC",
@@ -325,7 +351,21 @@
       "dz_proximal": 598.0,
       "dz_distal": 529.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "BCL",
+      "tf": "M",
+      "entry": 88.52,
+      "stop": 62.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 88.52,
+      "dz_distal": 62.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GGL",
@@ -337,19 +377,8 @@
       "dz_proximal": 20.5,
       "dz_distal": 17.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "GGL",
-      "tf": "M",
-      "entry": 19.6,
-      "stop": 17.01,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 19.6,
-      "dz_distal": 17.01,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PPL",
@@ -361,7 +390,47 @@
       "dz_proximal": 213.05,
       "dz_distal": 186.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "PPL",
+      "tf": "M",
+      "entry": 232.1,
+      "stop": 210.04,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 232.1,
+      "dz_distal": 210.04,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "CLOV",
+      "tf": "M",
+      "entry": 6.94,
+      "stop": 6.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 6.94,
+      "dz_distal": 6.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "THCCL",
+      "tf": "W",
+      "entry": 73.08,
+      "stop": 63.2,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 73.08,
+      "dz_distal": 63.2,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SLGL",
@@ -373,19 +442,21 @@
       "dz_proximal": 14.98,
       "dz_distal": 13.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SLGL",
       "tf": "M",
-      "entry": 17.24,
-      "stop": 13.03,
+      "entry": 16.3,
+      "stop": 12.88,
       "target": null,
       "rr": null,
-      "dz_proximal": 17.24,
-      "dz_distal": 13.03,
+      "dz_proximal": 16.3,
+      "dz_distal": 12.88,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CPHL",
@@ -397,7 +468,8 @@
       "dz_proximal": 65.9,
       "dz_distal": 56.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SEL",
@@ -409,19 +481,21 @@
       "dz_proximal": 29.9,
       "dz_distal": 22.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MARI",
       "tf": "M",
-      "entry": 674.9,
-      "stop": 539.13,
+      "entry": 692.0,
+      "stop": 614.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 674.9,
-      "dz_distal": 539.13,
+      "dz_proximal": 692.0,
+      "dz_distal": 614.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TELE",
@@ -433,7 +507,8 @@
       "dz_proximal": 6.99,
       "dz_distal": 6.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TELE",
@@ -445,7 +520,21 @@
       "dz_proximal": 8.4,
       "dz_distal": 5.42,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "AIRLINK",
+      "tf": "M",
+      "entry": 116.9,
+      "stop": 107.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 116.9,
+      "dz_distal": 107.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WASL",
@@ -457,7 +546,21 @@
       "dz_proximal": 6.44,
       "dz_distal": 5.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "CWHC",
+      "tf": "M",
+      "entry": 23.1,
+      "stop": 18.21,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 23.1,
+      "dz_distal": 18.21,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PSO",
@@ -469,7 +572,8 @@
       "dz_proximal": 348.22,
       "dz_distal": 337.58,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PSO",
@@ -481,7 +585,8 @@
       "dz_proximal": 359.0,
       "dz_distal": 332.21,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAVES",
@@ -493,7 +598,8 @@
       "dz_proximal": 9.19,
       "dz_distal": 7.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAVES",
@@ -505,7 +611,8 @@
       "dz_proximal": 9.24,
       "dz_distal": 7.03,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DGKC",
@@ -517,7 +624,8 @@
       "dz_proximal": 204.99,
       "dz_distal": 146.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SEARL",
@@ -529,7 +637,8 @@
       "dz_proximal": 95.9,
       "dz_distal": 60.66,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DCR",
@@ -541,7 +650,8 @@
       "dz_proximal": 39.0,
       "dz_distal": 38.49,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EPQL",
@@ -553,7 +663,8 @@
       "dz_proximal": 24.84,
       "dz_distal": 23.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EPQL",
@@ -565,7 +676,8 @@
       "dz_proximal": 24.74,
       "dz_distal": 23.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NOVENTRA",
@@ -577,7 +689,21 @@
       "dz_proximal": 30.89,
       "dz_distal": 22.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "ZAL",
+      "tf": "W",
+      "entry": 31.99,
+      "stop": 28.07,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 31.99,
+      "dz_distal": 28.07,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EMCO",
@@ -589,7 +715,8 @@
       "dz_proximal": 43.0,
       "dz_distal": 29.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GATM",
@@ -601,19 +728,8 @@
       "dz_proximal": 21.85,
       "dz_distal": 19.76,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "GATM",
-      "tf": "M",
-      "entry": 21.95,
-      "stop": 19.76,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 21.95,
-      "dz_distal": 19.76,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FANM",
@@ -625,7 +741,8 @@
       "dz_proximal": 10.98,
       "dz_distal": 8.78,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NRL",
@@ -637,7 +754,21 @@
       "dz_proximal": 459.85,
       "dz_distal": 421.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "SAZEW",
+      "tf": "M",
+      "entry": 1545.0,
+      "stop": 1370.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 1545.0,
+      "dz_distal": 1370.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "INIL",
@@ -649,7 +780,8 @@
       "dz_proximal": 166.0,
       "dz_distal": 134.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SYS",
@@ -661,7 +793,8 @@
       "dz_proximal": 121.39,
       "dz_distal": 105.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "STL",
@@ -673,19 +806,21 @@
       "dz_proximal": 23.5,
       "dz_distal": 21.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "STL",
       "tf": "M",
-      "entry": 24.73,
-      "stop": 22.0,
+      "entry": 26.7,
+      "stop": 22.1,
       "target": null,
       "rr": null,
-      "dz_proximal": 24.73,
-      "dz_distal": 22.0,
+      "dz_proximal": 26.7,
+      "dz_distal": 22.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ASL",
@@ -697,7 +832,8 @@
       "dz_proximal": 15.37,
       "dz_distal": 13.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NRSL",
@@ -709,7 +845,8 @@
       "dz_proximal": 35.09,
       "dz_distal": 32.12,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RPL",
@@ -721,7 +858,8 @@
       "dz_proximal": 14.8,
       "dz_distal": 12.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RPL",
@@ -733,7 +871,8 @@
       "dz_proximal": 16.4,
       "dz_distal": 12.7,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FEM",
@@ -745,31 +884,21 @@
       "dz_proximal": 12.49,
       "dz_distal": 9.8,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MWMP",
       "tf": "W",
-      "entry": 54.54,
-      "stop": 48.0,
+      "entry": 59.5,
+      "stop": 52.55,
       "target": null,
       "rr": null,
-      "dz_proximal": 54.54,
-      "dz_distal": 48.0,
+      "dz_proximal": 59.5,
+      "dz_distal": 52.55,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "MWMP",
-      "tf": "M",
-      "entry": 59.0,
-      "stop": 48.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 59.0,
-      "dz_distal": 48.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIPL",
@@ -781,7 +910,8 @@
       "dz_proximal": 27.04,
       "dz_distal": 23.63,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GGGL",
@@ -793,7 +923,8 @@
       "dz_proximal": 7.8,
       "dz_distal": 7.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GGGL",
@@ -805,7 +936,8 @@
       "dz_proximal": 9.25,
       "dz_distal": 6.7,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DOL",
@@ -817,31 +949,21 @@
       "dz_proximal": 31.0,
       "dz_distal": 25.36,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "ILP",
-      "tf": "W",
-      "entry": 103.0,
-      "stop": 99.5,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 103.0,
-      "dz_distal": 99.5,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAHDAT",
       "tf": "W",
-      "entry": 15.78,
-      "stop": 12.52,
+      "entry": 14.5,
+      "stop": 12.6,
       "target": null,
       "rr": null,
-      "dz_proximal": 15.78,
-      "dz_distal": 12.52,
+      "dz_proximal": 14.5,
+      "dz_distal": 12.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PREMA",
@@ -853,7 +975,21 @@
       "dz_proximal": 32.87,
       "dz_distal": 28.95,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "SNGP",
+      "tf": "M",
+      "entry": 97.0,
+      "stop": 87.11,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 97.0,
+      "dz_distal": 87.11,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TOMCL",
@@ -865,7 +1001,8 @@
       "dz_proximal": 33.65,
       "dz_distal": 23.57,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FABL",
@@ -877,7 +1014,8 @@
       "dz_proximal": 94.5,
       "dz_distal": 88.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FABL",
@@ -889,7 +1027,8 @@
       "dz_proximal": 97.0,
       "dz_distal": 75.83,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SYM",
@@ -901,7 +1040,8 @@
       "dz_proximal": 10.6,
       "dz_distal": 9.06,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SYM",
@@ -913,7 +1053,8 @@
       "dz_proximal": 10.99,
       "dz_distal": 9.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FATIMA",
@@ -925,7 +1066,8 @@
       "dz_proximal": 146.0,
       "dz_distal": 127.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FATIMA",
@@ -937,7 +1079,8 @@
       "dz_proximal": 152.0,
       "dz_distal": 120.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHDT",
@@ -949,7 +1092,8 @@
       "dz_proximal": 43.0,
       "dz_distal": 39.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHDT",
@@ -961,19 +1105,21 @@
       "dz_proximal": 46.84,
       "dz_distal": 40.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CPPL",
       "tf": "M",
-      "entry": 83.9,
-      "stop": 61.75,
+      "entry": 85.0,
+      "stop": 65.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 83.9,
-      "dz_distal": 61.75,
+      "dz_proximal": 85.0,
+      "dz_distal": 65.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UDLI",
@@ -985,7 +1131,8 @@
       "dz_proximal": 15.75,
       "dz_distal": 14.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MERIT",
@@ -997,19 +1144,21 @@
       "dz_proximal": 8.49,
       "dz_distal": 7.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MERIT",
       "tf": "M",
-      "entry": 10.28,
-      "stop": 8.01,
+      "entry": 10.81,
+      "stop": 7.1,
       "target": null,
       "rr": null,
-      "dz_proximal": 10.28,
-      "dz_distal": 8.01,
+      "dz_proximal": 10.81,
+      "dz_distal": 7.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GDL",
@@ -1021,7 +1170,21 @@
       "dz_proximal": 17.34,
       "dz_distal": 16.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "ADAMS",
+      "tf": "M",
+      "entry": 77.02,
+      "stop": 60.5,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 77.02,
+      "dz_distal": 60.5,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BFMOD",
@@ -1033,7 +1196,8 @@
       "dz_proximal": 29.0,
       "dz_distal": 14.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MEBL",
@@ -1045,19 +1209,8 @@
       "dz_proximal": 552.0,
       "dz_distal": 536.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "MEBL",
-      "tf": "M",
-      "entry": 567.0,
-      "stop": 527.59,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 567.0,
-      "dz_distal": 527.59,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TRSM",
@@ -1069,7 +1222,8 @@
       "dz_proximal": 13.85,
       "dz_distal": 12.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TRSM",
@@ -1081,7 +1235,8 @@
       "dz_proximal": 14.94,
       "dz_distal": 12.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MTL",
@@ -1093,7 +1248,8 @@
       "dz_proximal": 292.0,
       "dz_distal": 279.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MTL",
@@ -1105,7 +1261,8 @@
       "dz_proximal": 318.9,
       "dz_distal": 271.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "QTECH",
@@ -1117,7 +1274,8 @@
       "dz_proximal": 34.58,
       "dz_distal": 28.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "QTECH",
@@ -1129,7 +1287,8 @@
       "dz_proximal": 39.45,
       "dz_distal": 32.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AVN",
@@ -1141,7 +1300,8 @@
       "dz_proximal": 24.75,
       "dz_distal": 23.67,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AVN",
@@ -1153,7 +1313,21 @@
       "dz_proximal": 28.15,
       "dz_distal": 23.67,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "POML",
+      "tf": "M",
+      "entry": 193.91,
+      "stop": 143.61,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 193.91,
+      "dz_distal": 143.61,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HTL",
@@ -1165,7 +1339,8 @@
       "dz_proximal": 36.01,
       "dz_distal": 32.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HTL",
@@ -1177,19 +1352,21 @@
       "dz_proximal": 40.97,
       "dz_distal": 32.45,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FCL",
       "tf": "W",
-      "entry": 23.5,
-      "stop": 22.73,
+      "entry": 24.25,
+      "stop": 19.65,
       "target": null,
       "rr": null,
-      "dz_proximal": 23.5,
-      "dz_distal": 22.73,
+      "dz_proximal": 24.25,
+      "dz_distal": 19.65,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FCL",
@@ -1201,19 +1378,8 @@
       "dz_proximal": 24.25,
       "dz_distal": 19.65,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "POWER",
-      "tf": "W",
-      "entry": 21.64,
-      "stop": 19.51,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 21.64,
-      "dz_distal": 19.51,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "POWER",
@@ -1225,19 +1391,21 @@
       "dz_proximal": 22.89,
       "dz_distal": 20.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FTSM",
       "tf": "W",
-      "entry": 29.9,
-      "stop": 27.12,
+      "entry": 30.9,
+      "stop": 17.6,
       "target": null,
       "rr": null,
-      "dz_proximal": 29.9,
-      "dz_distal": 27.12,
+      "dz_proximal": 30.9,
+      "dz_distal": 17.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MUGHAL",
@@ -1249,7 +1417,8 @@
       "dz_proximal": 63.4,
       "dz_distal": 58.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MUGHAL",
@@ -1261,7 +1430,8 @@
       "dz_proximal": 58.3,
       "dz_distal": 40.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CEPB",
@@ -1273,7 +1443,8 @@
       "dz_proximal": 23.25,
       "dz_distal": 21.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CEPB",
@@ -1285,7 +1456,8 @@
       "dz_proximal": 24.48,
       "dz_distal": 21.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MIRKS",
@@ -1297,7 +1469,8 @@
       "dz_proximal": 31.3,
       "dz_distal": 29.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MIRKS",
@@ -1309,19 +1482,21 @@
       "dz_proximal": 34.45,
       "dz_distal": 28.36,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ICL",
       "tf": "M",
-      "entry": 132.0,
-      "stop": 117.0,
+      "entry": 153.99,
+      "stop": 110.11,
       "target": null,
       "rr": null,
-      "dz_proximal": 132.0,
-      "dz_distal": 117.0,
+      "dz_proximal": 153.99,
+      "dz_distal": 110.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KTML",
@@ -1333,7 +1508,8 @@
       "dz_proximal": 42.5,
       "dz_distal": 38.21,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KTML",
@@ -1345,7 +1521,34 @@
       "dz_proximal": 63.3,
       "dz_distal": 33.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "HCAR",
+      "tf": "M",
+      "entry": 215.9,
+      "stop": 192.12,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 215.9,
+      "dz_distal": 192.12,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SHEZ",
+      "tf": "M",
+      "entry": 259.0,
+      "stop": 202.01,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 259.0,
+      "dz_distal": 202.01,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BNWM",
@@ -1357,19 +1560,8 @@
       "dz_proximal": 60.97,
       "dz_distal": 50.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "BNWM",
-      "tf": "M",
-      "entry": 71.43,
-      "stop": 58.2,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 71.43,
-      "dz_distal": 58.2,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KSBP",
@@ -1381,7 +1573,8 @@
       "dz_proximal": 228.89,
       "dz_distal": 155.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FML",
@@ -1393,7 +1586,21 @@
       "dz_proximal": 39.89,
       "dz_distal": 34.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "FML",
+      "tf": "M",
+      "entry": 43.96,
+      "stop": 39.06,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 43.96,
+      "dz_distal": 39.06,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TCORP",
@@ -1405,7 +1612,8 @@
       "dz_proximal": 20.5,
       "dz_distal": 17.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TCORP",
@@ -1417,7 +1625,8 @@
       "dz_proximal": 20.95,
       "dz_distal": 18.52,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KOHTM",
@@ -1429,7 +1638,8 @@
       "dz_proximal": 98.0,
       "dz_distal": 89.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KOHTM",
@@ -1441,31 +1651,34 @@
       "dz_proximal": 98.0,
       "dz_distal": 86.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GATI",
       "tf": "W",
-      "entry": 85.79,
-      "stop": 81.22,
+      "entry": 85.99,
+      "stop": 77.6,
       "target": null,
       "rr": null,
-      "dz_proximal": 85.79,
-      "dz_distal": 81.22,
+      "dz_proximal": 85.99,
+      "dz_distal": 77.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DYNO",
-      "tf": "W",
-      "entry": 227.9,
-      "stop": 217.11,
+      "tf": "M",
+      "entry": 265.0,
+      "stop": 243.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 227.9,
-      "dz_distal": 217.11,
+      "dz_proximal": 265.0,
+      "dz_distal": 243.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HRPL",
@@ -1477,7 +1690,8 @@
       "dz_proximal": 21.37,
       "dz_distal": 16.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ZAHID",
@@ -1489,7 +1703,8 @@
       "dz_proximal": 57.46,
       "dz_distal": 52.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZAHID",
@@ -1501,19 +1716,8 @@
       "dz_proximal": 61.0,
       "dz_distal": 51.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "ISL",
-      "tf": "W",
-      "entry": 82.98,
-      "stop": 80.11,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 82.98,
-      "dz_distal": 80.11,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISL",
@@ -1525,7 +1729,8 @@
       "dz_proximal": 92.0,
       "dz_distal": 65.45,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KOHE",
@@ -1537,7 +1742,8 @@
       "dz_proximal": 15.0,
       "dz_distal": 12.33,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KOHE",
@@ -1549,7 +1755,8 @@
       "dz_proximal": 15.0,
       "dz_distal": 12.42,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PICT",
@@ -1561,19 +1768,21 @@
       "dz_proximal": 43.51,
       "dz_distal": 40.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PICT",
       "tf": "M",
-      "entry": 49.2,
-      "stop": 41.5,
+      "entry": 51.9,
+      "stop": 37.1,
       "target": null,
       "rr": null,
-      "dz_proximal": 49.2,
-      "dz_distal": 41.5,
+      "dz_proximal": 51.9,
+      "dz_distal": 37.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IREIT",
@@ -1585,7 +1794,8 @@
       "dz_proximal": 7.95,
       "dz_distal": 7.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OML",
@@ -1597,19 +1807,8 @@
       "dz_proximal": 139.26,
       "dz_distal": 91.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "OML",
-      "tf": "M",
-      "entry": 139.26,
-      "stop": 91.01,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 139.26,
-      "dz_distal": 91.01,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IMAGE",
@@ -1621,19 +1820,34 @@
       "dz_proximal": 21.1,
       "dz_distal": 19.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "AGTL",
+      "tf": "M",
+      "entry": 392.0,
+      "stop": 340.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 392.0,
+      "dz_distal": 340.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HINO",
       "tf": "W",
-      "entry": 304.99,
-      "stop": 271.74,
+      "entry": 309.98,
+      "stop": 288.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 304.99,
-      "dz_distal": 271.74,
+      "dz_proximal": 309.98,
+      "dz_distal": 288.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HINO",
@@ -1645,19 +1859,8 @@
       "dz_proximal": 354.99,
       "dz_distal": 286.02,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "TGL",
-      "tf": "M",
-      "entry": 198.7,
-      "stop": 183.12,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 198.7,
-      "dz_distal": 183.12,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGP",
@@ -1669,7 +1872,8 @@
       "dz_proximal": 158.9,
       "dz_distal": 148.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "OLPM",
@@ -1681,19 +1885,8 @@
       "dz_proximal": 26.45,
       "dz_distal": 24.4,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "JSML",
-      "tf": "M",
-      "entry": 62.7,
-      "stop": 50.18,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 62.7,
-      "dz_distal": 50.18,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BFAGRO",
@@ -1705,7 +1898,21 @@
       "dz_proximal": 28.3,
       "dz_distal": 26.52,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "TATM",
+      "tf": "M",
+      "entry": 144.0,
+      "stop": 126.03,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 144.0,
+      "dz_distal": 126.03,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ATRL",
@@ -1717,7 +1924,8 @@
       "dz_proximal": 917.0,
       "dz_distal": 825.56,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ITTEFAQ",
@@ -1729,7 +1937,8 @@
       "dz_proximal": 8.39,
       "dz_distal": 6.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ITTEFAQ",
@@ -1741,31 +1950,73 @@
       "dz_proximal": 8.89,
       "dz_distal": 7.29,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "IDEAL",
+      "tf": "M",
+      "entry": 62.5,
+      "stop": 45.67,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 62.5,
+      "dz_distal": 45.67,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "WAFI",
+      "tf": "W",
+      "entry": 163.0,
+      "stop": 154.1,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 163.0,
+      "dz_distal": 154.1,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAFI",
       "tf": "M",
-      "entry": 157.0,
-      "stop": 133.21,
+      "entry": 168.25,
+      "stop": 141.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 157.0,
-      "dz_distal": 133.21,
+      "dz_proximal": 168.25,
+      "dz_distal": 141.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "OCTOPUS",
+      "tf": "M",
+      "entry": 28.42,
+      "stop": 25.12,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 28.42,
+      "dz_distal": 25.12,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CSAP",
       "tf": "M",
-      "entry": 111.9,
-      "stop": 78.25,
+      "entry": 91.5,
+      "stop": 79.07,
       "target": null,
       "rr": null,
-      "dz_proximal": 111.9,
-      "dz_distal": 78.25,
+      "dz_proximal": 91.5,
+      "dz_distal": 79.07,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GHGL",
@@ -1777,7 +2028,8 @@
       "dz_proximal": 40.0,
       "dz_distal": 36.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ANL",
@@ -1789,7 +2041,8 @@
       "dz_proximal": 9.01,
       "dz_distal": 8.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ANL",
@@ -1801,7 +2054,8 @@
       "dz_proximal": 9.15,
       "dz_distal": 6.4,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GWLC",
@@ -1813,7 +2067,8 @@
       "dz_proximal": 45.38,
       "dz_distal": 41.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GWLC",
@@ -1825,7 +2080,8 @@
       "dz_proximal": 46.66,
       "dz_distal": 32.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "LCI",
@@ -1837,7 +2093,8 @@
       "dz_proximal": 193.99,
       "dz_distal": 174.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "IBLHL",
@@ -1849,7 +2106,8 @@
       "dz_proximal": 43.47,
       "dz_distal": 36.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBLHL",
@@ -1861,31 +2119,34 @@
       "dz_proximal": 45.85,
       "dz_distal": 36.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UBDL",
       "tf": "W",
-      "entry": 25.69,
-      "stop": 21.5,
+      "entry": 25.15,
+      "stop": 19.2,
       "target": null,
       "rr": null,
-      "dz_proximal": 25.69,
-      "dz_distal": 21.5,
+      "dz_proximal": 25.15,
+      "dz_distal": 19.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UBDL",
       "tf": "M",
-      "entry": 33.49,
-      "stop": 24.35,
+      "entry": 36.98,
+      "stop": 20.65,
       "target": null,
       "rr": null,
-      "dz_proximal": 33.49,
-      "dz_distal": 24.35,
+      "dz_proximal": 36.98,
+      "dz_distal": 20.65,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BERG",
@@ -1897,7 +2158,8 @@
       "dz_proximal": 102.0,
       "dz_distal": 91.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BERG",
@@ -1909,7 +2171,8 @@
       "dz_proximal": 102.0,
       "dz_distal": 80.65,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKQATAR",
@@ -1921,7 +2184,8 @@
       "dz_proximal": 15.98,
       "dz_distal": 14.95,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GAL",
@@ -1933,7 +2197,8 @@
       "dz_proximal": 584.0,
       "dz_distal": 487.13,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GTYR",
@@ -1945,7 +2210,8 @@
       "dz_proximal": 24.99,
       "dz_distal": 22.03,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GTYR",
@@ -1957,7 +2223,8 @@
       "dz_proximal": 30.75,
       "dz_distal": 22.49,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CHCC",
@@ -1969,7 +2236,8 @@
       "dz_proximal": 293.66,
       "dz_distal": 256.66,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CHCC",
@@ -1981,7 +2249,8 @@
       "dz_proximal": 290.0,
       "dz_distal": 228.7,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GLAXO",
@@ -1993,7 +2262,8 @@
       "dz_proximal": 332.98,
       "dz_distal": 299.51,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GLAXO",
@@ -2005,31 +2275,8 @@
       "dz_proximal": 332.6,
       "dz_distal": 305.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "ASTM",
-      "tf": "W",
-      "entry": 58.9,
-      "stop": 52.65,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 58.9,
-      "dz_distal": 52.65,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "NETSOL",
-      "tf": "M",
-      "entry": 108.49,
-      "stop": 87.66,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 108.49,
-      "dz_distal": 87.66,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MRNS",
@@ -2041,7 +2288,8 @@
       "dz_proximal": 61.8,
       "dz_distal": 57.65,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MRNS",
@@ -2053,7 +2301,8 @@
       "dz_proximal": 64.99,
       "dz_distal": 52.32,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PQGTL",
@@ -2065,19 +2314,8 @@
       "dz_proximal": 11.81,
       "dz_distal": 10.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "PIOC",
-      "tf": "M",
-      "entry": 264.99,
-      "stop": 200.01,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 264.99,
-      "dz_distal": 200.01,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ATBA",
@@ -2089,19 +2327,21 @@
       "dz_proximal": 159.0,
       "dz_distal": 143.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ATBA",
       "tf": "M",
-      "entry": 160.0,
-      "stop": 140.0,
+      "entry": 166.38,
+      "stop": 148.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 160.0,
-      "dz_distal": 140.0,
+      "dz_proximal": 166.38,
+      "dz_distal": 148.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JATM",
@@ -2113,7 +2353,8 @@
       "dz_proximal": 62.05,
       "dz_distal": 54.44,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BFBIO",
@@ -2125,19 +2366,21 @@
       "dz_proximal": 129.98,
       "dz_distal": 121.05,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ABOT",
       "tf": "M",
-      "entry": 1034.0,
-      "stop": 790.0,
+      "entry": 1017.0,
+      "stop": 838.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 1034.0,
-      "dz_distal": 790.0,
+      "dz_proximal": 1017.0,
+      "dz_distal": 838.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MSCL",
@@ -2149,7 +2392,8 @@
       "dz_proximal": 25.65,
       "dz_distal": 18.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HINOON",
@@ -2161,7 +2405,8 @@
       "dz_proximal": 965.43,
       "dz_distal": 849.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HINOON",
@@ -2173,7 +2418,8 @@
       "dz_proximal": 980.0,
       "dz_distal": 910.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FECTC",
@@ -2185,7 +2431,8 @@
       "dz_proximal": 103.75,
       "dz_distal": 75.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BUXL",
@@ -2197,7 +2444,8 @@
       "dz_proximal": 342.33,
       "dz_distal": 275.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZTL",
@@ -2209,7 +2457,8 @@
       "dz_proximal": 17.25,
       "dz_distal": 14.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIFO",
@@ -2221,7 +2470,8 @@
       "dz_proximal": 104.16,
       "dz_distal": 94.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BIFO",
@@ -2233,31 +2483,21 @@
       "dz_proximal": 122.0,
       "dz_distal": 94.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FIBLM",
       "tf": "W",
-      "entry": 16.3,
-      "stop": 13.62,
+      "entry": 15.5,
+      "stop": 14.55,
       "target": null,
       "rr": null,
-      "dz_proximal": 16.3,
-      "dz_distal": 13.62,
+      "dz_proximal": 15.5,
+      "dz_distal": 14.55,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "FIBLM",
-      "tf": "M",
-      "entry": 14.74,
-      "stop": 9.12,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 14.74,
-      "dz_distal": 9.12,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SINDM",
@@ -2269,7 +2509,34 @@
       "dz_proximal": 65.25,
       "dz_distal": 56.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "COLG",
+      "tf": "M",
+      "entry": 1199.0,
+      "stop": 1052.2,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 1199.0,
+      "dz_distal": 1052.2,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "GADT",
+      "tf": "M",
+      "entry": 314.98,
+      "stop": 260.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 314.98,
+      "dz_distal": 260.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FECM",
@@ -2281,7 +2548,8 @@
       "dz_proximal": 19.0,
       "dz_distal": 13.43,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FECM",
@@ -2293,7 +2561,8 @@
       "dz_proximal": 20.0,
       "dz_distal": 14.6,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PTL",
@@ -2305,7 +2574,8 @@
       "dz_proximal": 47.7,
       "dz_distal": 46.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PTL",
@@ -2317,7 +2587,8 @@
       "dz_proximal": 47.87,
       "dz_distal": 37.96,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GOC",
@@ -2329,7 +2600,8 @@
       "dz_proximal": 197.97,
       "dz_distal": 151.12,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DAAG",
@@ -2341,7 +2613,8 @@
       "dz_proximal": 168.88,
       "dz_distal": 140.8,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "APL",
@@ -2353,7 +2626,8 @@
       "dz_proximal": 574.0,
       "dz_distal": 485.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "APL",
@@ -2365,7 +2639,8 @@
       "dz_proximal": 571.0,
       "dz_distal": 529.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "TOWL",
@@ -2377,7 +2652,8 @@
       "dz_proximal": 125.0,
       "dz_distal": 114.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "TOWL",
@@ -2389,19 +2665,21 @@
       "dz_proximal": 129.99,
       "dz_distal": 95.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "JDMT",
       "tf": "W",
-      "entry": 114.98,
-      "stop": 96.17,
+      "entry": 121.64,
+      "stop": 95.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 114.98,
-      "dz_distal": 96.17,
+      "dz_proximal": 121.64,
+      "dz_distal": 95.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "JDMT",
@@ -2413,7 +2691,8 @@
       "dz_proximal": 135.55,
       "dz_distal": 96.17,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "RUPL",
@@ -2425,7 +2704,8 @@
       "dz_proximal": 25.98,
       "dz_distal": 23.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "RUPL",
@@ -2437,7 +2717,8 @@
       "dz_proximal": 32.2,
       "dz_distal": 23.46,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SARC",
@@ -2449,31 +2730,21 @@
       "dz_proximal": 76.73,
       "dz_distal": 63.55,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SARC",
       "tf": "M",
-      "entry": 81.0,
-      "stop": 68.1,
+      "entry": 84.78,
+      "stop": 46.68,
       "target": null,
       "rr": null,
-      "dz_proximal": 81.0,
-      "dz_distal": 68.1,
+      "dz_proximal": 84.78,
+      "dz_distal": 46.68,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "ELCM",
-      "tf": "W",
-      "entry": 220.63,
-      "stop": 190.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 220.63,
-      "dz_distal": 190.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SRVI",
@@ -2485,7 +2756,8 @@
       "dz_proximal": 175.0,
       "dz_distal": 153.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SRVI",
@@ -2497,7 +2769,8 @@
       "dz_proximal": 182.0,
       "dz_distal": 153.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "MFFL",
@@ -2509,7 +2782,8 @@
       "dz_proximal": 138.44,
       "dz_distal": 124.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "MFFL",
@@ -2521,31 +2795,34 @@
       "dz_proximal": 152.5,
       "dz_distal": 129.34,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "STCL",
       "tf": "M",
-      "entry": 8.48,
-      "stop": 7.8,
+      "entry": 9.55,
+      "stop": 7.41,
       "target": null,
       "rr": null,
-      "dz_proximal": 8.48,
-      "dz_distal": 7.8,
+      "dz_proximal": 9.55,
+      "dz_distal": 7.41,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "KPUS",
       "tf": "M",
-      "entry": 1280.0,
-      "stop": 880.0,
+      "entry": 1876.0,
+      "stop": 650.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 1280.0,
-      "dz_distal": 880.0,
+      "dz_proximal": 1876.0,
+      "dz_distal": 650.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SZTM",
@@ -2557,7 +2834,8 @@
       "dz_proximal": 145.0,
       "dz_distal": 134.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CFL",
@@ -2569,7 +2847,8 @@
       "dz_proximal": 91.78,
       "dz_distal": 46.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHCM",
@@ -2581,7 +2860,8 @@
       "dz_proximal": 67.0,
       "dz_distal": 51.61,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HALEON",
@@ -2593,7 +2873,8 @@
       "dz_proximal": 683.95,
       "dz_distal": 658.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HALEON",
@@ -2605,7 +2886,8 @@
       "dz_proximal": 720.0,
       "dz_distal": 650.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UDPL",
@@ -2617,7 +2899,8 @@
       "dz_proximal": 98.59,
       "dz_distal": 88.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UDPL",
@@ -2629,7 +2912,8 @@
       "dz_proximal": 98.59,
       "dz_distal": 88.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CRTM",
@@ -2641,7 +2925,8 @@
       "dz_proximal": 78.49,
       "dz_distal": 55.18,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "WAHN",
@@ -2653,7 +2938,8 @@
       "dz_proximal": 234.9,
       "dz_distal": 216.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "WAHN",
@@ -2665,7 +2951,8 @@
       "dz_proximal": 250.5,
       "dz_distal": 208.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PKGS",
@@ -2677,7 +2964,8 @@
       "dz_proximal": 630.0,
       "dz_distal": 600.02,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ZIL",
@@ -2689,19 +2977,8 @@
       "dz_proximal": 338.99,
       "dz_distal": 275.15,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "ZIL",
-      "tf": "M",
-      "entry": 334.88,
-      "stop": 275.15,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 334.88,
-      "dz_distal": 275.15,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FHAM",
@@ -2713,7 +2990,8 @@
       "dz_proximal": 29.24,
       "dz_distal": 26.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FHAM",
@@ -2725,19 +3003,21 @@
       "dz_proximal": 32.99,
       "dz_distal": 27.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "EXIDE",
       "tf": "W",
-      "entry": 398.0,
-      "stop": 366.0,
+      "entry": 385.99,
+      "stop": 367.73,
       "target": null,
       "rr": null,
-      "dz_proximal": 398.0,
-      "dz_distal": 366.0,
+      "dz_proximal": 385.99,
+      "dz_distal": 367.73,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "EXIDE",
@@ -2749,7 +3029,8 @@
       "dz_proximal": 466.25,
       "dz_distal": 358.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKD",
@@ -2761,19 +3042,21 @@
       "dz_proximal": 110.0,
       "dz_distal": 97.12,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "PAKD",
       "tf": "M",
-      "entry": 138.0,
-      "stop": 85.01,
+      "entry": 123.94,
+      "stop": 115.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 138.0,
-      "dz_distal": 85.01,
+      "dz_proximal": 123.94,
+      "dz_distal": 115.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AGIL",
@@ -2785,7 +3068,21 @@
       "dz_proximal": 141.2,
       "dz_distal": 121.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "AGIL",
+      "tf": "M",
+      "entry": 143.95,
+      "stop": 126.57,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 143.95,
+      "dz_distal": 126.57,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SURC",
@@ -2797,19 +3094,8 @@
       "dz_proximal": 146.23,
       "dz_distal": 116.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "SURC",
-      "tf": "M",
-      "entry": 146.23,
-      "stop": 128.02,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 146.23,
-      "dz_distal": 128.02,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "REDCO",
@@ -2821,7 +3107,8 @@
       "dz_proximal": 40.4,
       "dz_distal": 14.9,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "GVGL",
@@ -2833,7 +3120,8 @@
       "dz_proximal": 46.0,
       "dz_distal": 41.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "GVGL",
@@ -2845,7 +3133,8 @@
       "dz_proximal": 61.39,
       "dz_distal": 45.53,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ECOP",
@@ -2857,7 +3146,21 @@
       "dz_proximal": 39.75,
       "dz_distal": 33.82,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
+    },
+    {
+      "symbol": "ECOP",
+      "tf": "M",
+      "entry": 44.5,
+      "stop": 39.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 44.5,
+      "dz_distal": 39.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "BWHL",
@@ -2869,7 +3172,8 @@
       "dz_proximal": 219.69,
       "dz_distal": 210.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BWHL",
@@ -2881,7 +3185,8 @@
       "dz_proximal": 240.08,
       "dz_distal": 208.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "PAKOXY",
@@ -2893,7 +3198,8 @@
       "dz_proximal": 381.0,
       "dz_distal": 331.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DINT",
@@ -2905,19 +3211,21 @@
       "dz_proximal": 63.98,
       "dz_distal": 53.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "DINT",
       "tf": "M",
-      "entry": 59.99,
-      "stop": 43.0,
+      "entry": 64.3,
+      "stop": 52.01,
       "target": null,
       "rr": null,
-      "dz_proximal": 59.99,
-      "dz_distal": 43.0,
+      "dz_proximal": 64.3,
+      "dz_distal": 52.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SHFA",
@@ -2929,7 +3237,8 @@
       "dz_proximal": 427.0,
       "dz_distal": 357.06,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHFA",
@@ -2941,7 +3250,21 @@
       "dz_proximal": 557.0,
       "dz_distal": 431.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
+    },
+    {
+      "symbol": "SANSM",
+      "tf": "W",
+      "entry": 135.92,
+      "stop": 100.0,
+      "target": null,
+      "rr": null,
+      "dz_proximal": 135.92,
+      "dz_distal": 100.0,
+      "note": "price touched DZ: wait confirmation",
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FEROZ",
@@ -2953,7 +3276,8 @@
       "dz_proximal": 355.0,
       "dz_distal": 311.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "FEROZ",
@@ -2965,7 +3289,8 @@
       "dz_proximal": 384.0,
       "dz_distal": 306.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SITC",
@@ -2977,7 +3302,8 @@
       "dz_proximal": 469.0,
       "dz_distal": 400.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HAEL",
@@ -2989,7 +3315,8 @@
       "dz_proximal": 27.89,
       "dz_distal": 22.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ANTM",
@@ -3001,7 +3328,8 @@
       "dz_proximal": 49.37,
       "dz_distal": 46.5,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHSML",
@@ -3013,7 +3341,8 @@
       "dz_proximal": 395.0,
       "dz_distal": 334.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SHSML",
@@ -3025,31 +3354,21 @@
       "dz_proximal": 423.5,
       "dz_distal": 326.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SNAI",
       "tf": "W",
-      "entry": 37.95,
-      "stop": 33.31,
+      "entry": 38.42,
+      "stop": 33.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 37.95,
-      "dz_distal": 33.31,
+      "dz_proximal": 38.42,
+      "dz_distal": 33.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "SNAI",
-      "tf": "M",
-      "entry": 38.5,
-      "stop": 33.31,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 38.5,
-      "dz_distal": 33.31,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBFL",
@@ -3061,31 +3380,34 @@
       "dz_proximal": 253.0,
       "dz_distal": 232.2,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "IBFL",
       "tf": "M",
-      "entry": 255.56,
-      "stop": 230.0,
+      "entry": 237.0,
+      "stop": 181.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 255.56,
-      "dz_distal": 230.0,
+      "dz_proximal": 237.0,
+      "dz_distal": 181.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ALNRS",
       "tf": "W",
-      "entry": 134.99,
-      "stop": 111.0,
+      "entry": 130.99,
+      "stop": 108.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 134.99,
-      "dz_distal": 111.0,
+      "dz_proximal": 130.99,
+      "dz_distal": 108.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ALNRS",
@@ -3097,19 +3419,21 @@
       "dz_proximal": 144.0,
       "dz_distal": 108.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "ISIL",
       "tf": "W",
-      "entry": 1720.0,
-      "stop": 1270.02,
+      "entry": 1700.0,
+      "stop": 1480.01,
       "target": null,
       "rr": null,
-      "dz_proximal": 1720.0,
-      "dz_distal": 1270.02,
+      "dz_proximal": 1700.0,
+      "dz_distal": 1480.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "ISIL",
@@ -3121,7 +3445,8 @@
       "dz_proximal": 1849.99,
       "dz_distal": 1705.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "FIMM",
@@ -3133,19 +3458,21 @@
       "dz_proximal": 195.0,
       "dz_distal": 164.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
-      "symbol": "FIMM",
+      "symbol": "FRSM",
       "tf": "M",
-      "entry": 218.0,
-      "stop": 181.1,
+      "entry": 40.95,
+      "stop": 38.06,
       "target": null,
       "rr": null,
-      "dz_proximal": 218.0,
-      "dz_distal": 181.1,
+      "dz_proximal": 40.95,
+      "dz_distal": 38.06,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AABS",
@@ -3157,19 +3484,8 @@
       "dz_proximal": 748.0,
       "dz_distal": 650.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "AABS",
-      "tf": "M",
-      "entry": 805.0,
-      "stop": 730.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 805.0,
-      "dz_distal": 730.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "SASML",
@@ -3181,19 +3497,8 @@
       "dz_proximal": 275.0,
       "dz_distal": 208.57,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "SASML",
-      "tf": "M",
-      "entry": 345.65,
-      "stop": 271.03,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 345.65,
-      "dz_distal": 271.03,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "KHYT",
@@ -3205,43 +3510,21 @@
       "dz_proximal": 1747.5,
       "dz_distal": 1452.11,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "KHYT",
-      "tf": "M",
-      "entry": 1707.98,
-      "stop": 1363.11,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 1707.98,
-      "dz_distal": 1363.11,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BHAT",
       "tf": "M",
-      "entry": 980.0,
+      "entry": 1412.21,
       "stop": 775.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 980.0,
+      "dz_proximal": 1412.21,
       "dz_distal": 775.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "DMC",
-      "tf": "W",
-      "entry": 142.0,
-      "stop": 129.41,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 142.0,
-      "dz_distal": 129.41,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "DMC",
@@ -3253,7 +3536,8 @@
       "dz_proximal": 187.35,
       "dz_distal": 136.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "NESTLE",
@@ -3265,19 +3549,21 @@
       "dz_proximal": 7244.0,
       "dz_distal": 6802.12,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "NESTLE",
       "tf": "M",
-      "entry": 7300.0,
+      "entry": 7244.44,
       "stop": 6809.01,
       "target": null,
       "rr": null,
-      "dz_proximal": 7300.0,
+      "dz_proximal": 7244.44,
       "dz_distal": 6809.01,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "CCM",
@@ -3289,55 +3575,47 @@
       "dz_proximal": 49.98,
       "dz_distal": 37.61,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "CCM",
       "tf": "M",
-      "entry": 52.69,
-      "stop": 45.1,
+      "entry": 47.0,
+      "stop": 35.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 52.69,
-      "dz_distal": 45.1,
+      "dz_proximal": 47.0,
+      "dz_distal": 35.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "AHTM",
       "tf": "W",
-      "entry": 95.78,
-      "stop": 73.27,
+      "entry": 86.49,
+      "stop": 73.02,
       "target": null,
       "rr": null,
-      "dz_proximal": 95.78,
-      "dz_distal": 73.27,
+      "dz_proximal": 86.49,
+      "dz_distal": 73.02,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "AHTM",
       "tf": "M",
-      "entry": 105.0,
-      "stop": 80.01,
+      "entry": 102.95,
+      "stop": 82.0,
       "target": null,
       "rr": null,
-      "dz_proximal": 105.0,
-      "dz_distal": 80.01,
+      "dz_proximal": 102.95,
+      "dz_distal": 82.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "NSRM",
-      "tf": "M",
-      "entry": 283.0,
-      "stop": 212.01,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 283.0,
-      "dz_distal": 212.01,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "UPFL",
@@ -3349,7 +3627,8 @@
       "dz_proximal": 25999.0,
       "dz_distal": 22562.78,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "UPFL",
@@ -3361,19 +3640,8 @@
       "dz_proximal": 27769.99,
       "dz_distal": 22562.78,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "SIEM",
-      "tf": "W",
-      "entry": 1548.99,
-      "stop": 1350.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 1548.99,
-      "dz_distal": 1350.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "SIEM",
@@ -3385,7 +3653,8 @@
       "dz_proximal": 1589.9,
       "dz_distal": 1405.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "HPL",
@@ -3397,7 +3666,8 @@
       "dz_proximal": 4050.0,
       "dz_distal": 3850.0,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "HPL",
@@ -3409,7 +3679,8 @@
       "dz_proximal": 4180.0,
       "dz_distal": 3901.3,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "RMPL",
@@ -3421,67 +3692,47 @@
       "dz_proximal": 8596.0,
       "dz_distal": 8100.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
-      "symbol": "STJT",
-      "tf": "W",
-      "entry": 109.0,
-      "stop": 85.02,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 109.0,
-      "dz_distal": 85.02,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "MSOT",
-      "tf": "W",
-      "entry": 126.0,
-      "stop": 119.0,
-      "target": null,
-      "rr": null,
-      "dz_proximal": 126.0,
-      "dz_distal": 119.0,
-      "note": "price touched DZ: wait confirmation",
-      "list": "L4"
-    },
-    {
-      "symbol": "MSOT",
+      "symbol": "RMPL",
       "tf": "M",
-      "entry": 142.9,
-      "stop": 119.0,
+      "entry": 8989.99,
+      "stop": 8100.1,
       "target": null,
       "rr": null,
-      "dz_proximal": 142.9,
-      "dz_distal": 119.0,
+      "dz_proximal": 8989.99,
+      "dz_distal": 8100.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
-      "symbol": "BTL",
+      "symbol": "MSOT",
       "tf": "W",
-      "entry": 820.99,
-      "stop": 766.0,
+      "entry": 164.07,
+      "stop": 114.75,
       "target": null,
       "rr": null,
-      "dz_proximal": 820.99,
-      "dz_distal": 766.0,
+      "dz_proximal": 164.07,
+      "dz_distal": 114.75,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "BTL",
       "tf": "M",
       "entry": 874.98,
-      "stop": 760.0,
+      "stop": 760.1,
       "target": null,
       "rr": null,
       "dz_proximal": 874.98,
-      "dz_distal": 760.0,
+      "dz_distal": 760.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     },
     {
       "symbol": "REWM",
@@ -3493,19 +3744,21 @@
       "dz_proximal": 178.99,
       "dz_distal": 151.1,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-12-18"
     },
     {
       "symbol": "REWM",
       "tf": "M",
-      "entry": 178.99,
-      "stop": 151.1,
+      "entry": 185.99,
+      "stop": 143.02,
       "target": null,
       "rr": null,
-      "dz_proximal": 178.99,
-      "dz_distal": 151.1,
+      "dz_proximal": 185.99,
+      "dz_distal": 143.02,
       "note": "price touched DZ: wait confirmation",
-      "list": "L4"
+      "list": "L4",
+      "candle_closed": "2026-11-30"
     }
   ]
 }
